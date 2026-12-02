@@ -19,12 +19,28 @@
 }
 
 /* ---------------------------------------------------------------- Links
-   Text links are ArgoX Blue at weight 500, and are never underlined.
-   Mintlify's default inline link draws a 1px bottom border; the brand does not. */
+   The brand never underlines a link. Mintlify draws its inline links with a
+   1px bottom border, and some of its utility classes add text-decoration, so
+   this covers both everywhere a link appears. */
+#content-area a,
+#content-area a:hover,
+#content-area a:focus,
+#footer a,
+#footer a:hover,
+#banner a,
+#banner a:hover,
+#sidebar a,
+#sidebar a:hover,
+#navbar a,
+#navbar a:hover {
+  text-decoration: none !important;
+  border-bottom: 0 !important;
+}
+
+/* Text links in the content are ArgoX Blue at weight 500. */
 #content-area a.link,
 #content-area a.link:hover,
 #content-area a.link:focus {
-  border-bottom: 0;
   color: var(--argox-blue);
   font-weight: 500;
 }
@@ -221,10 +237,21 @@
   border-color: var(--argox-foot-hair);
 }
 
-/* The footer is where ArgoX introduces itself, so it carries the lockup
-   with "A Netstreet company" rather than the plain wordmark. */
+/* The footer is where ArgoX introduces itself, so it carries the lockup with
+   "A Netstreet company" rather than the plain wordmark. The image is collapsed
+   to nothing and the lockup drawn as a background: `content: url()` on an
+   <img> is not honoured by every browser, and the ink logo is invisible here. */
 #footer img {
-  content: url("/logo/argox-netstreet-white.svg");
+  width: 0;
   height: 42px;
-  width: auto;
+  padding-left: 150px;
+  box-sizing: content-box;
+  background: url("/logo/argox-netstreet-white.svg") no-repeat left center;
+  background-size: contain;
+}
+
+/* The manual sets 31px as the smallest the full logo may be shown. */
+#navbar img,
+header img[alt$="logo"] {
+  min-height: 31px;
 }
