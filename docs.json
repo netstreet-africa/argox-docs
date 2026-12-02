@@ -9,6 +9,12 @@
     "dark": "#0B3DB0"
   },
   "favicon": "/favicon.svg",
+  "background": {
+    "color": {
+      "light": "#F7F8FA",
+      "dark": "#041745"
+    }
+  },
   "logo": {
     "light": "/logo/argox-ink.svg",
     "dark": "/logo/argox-white.svg",
@@ -180,5 +186,9 @@
         ]
       }
     ]
+  },
+  "banner": {
+    "content": "ArgoX · A [Netstreet company](https://netstreet.africa) · Software · Data · Automation · AI · Cloud",
+    "dismissible": false
   }
 }

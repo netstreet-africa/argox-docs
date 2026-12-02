@@ -51,6 +51,11 @@ Colours, type and the rest come from the ArgoX Brand Manual. The values used her
 
 The logo files are copied from the website and are final. Don't redraw or restyle them.
 
+Pages are composed in bands, as the manual sets out: the Navy strip above the header, ArgoX Blue
+hero and closing bands with the slow wave lines behind them, light sections between, and the
+Footer Blue footer carrying the lockup with "A Netstreet company". The band classes live in
+`style.css`; see [CONTRIBUTING.md](CONTRIBUTING.md) for how to use them.
+
 ## Publishing
 
 A push to `main` deploys the site **once the repository is connected to Mintlify**. That connection has not been made yet. To make it:

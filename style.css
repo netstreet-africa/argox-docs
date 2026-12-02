@@ -1,19 +1,229 @@
 /* ArgoX brand overrides. Loaded on every page automatically by Mintlify.
+   Colours and roles come from the ArgoX Brand Manual v1.0.
    Keep this file small: use docs.json keys first, then Tailwind classes, then this. */
 
-/* Text links are ArgoX Blue at weight 500, and are never underlined.
+:root {
+  --argox-blue: #0d46db;
+  --argox-blue-2: #0b3db0;
+  --argox-navy: #041745;
+  --argox-foot: #07256a;
+  --argox-foot-hair: #1e458f;
+  --argox-foot-ash: #aec2ec;
+  --argox-foot-dim: #8499c8;
+  --argox-on-blue-text: #e4ecff;
+  --argox-on-blue-soft: #bcd0ff;
+  --argox-on-blue-accent: #9fc2ff;
+  --argox-white-16: rgba(255, 255, 255, 0.16);
+  --argox-radius: 3px;
+}
+
+/* ---------------------------------------------------------------- Links
+   Text links are ArgoX Blue at weight 500, and are never underlined.
    Mintlify's default inline link draws a 1px bottom border; the brand does not. */
 #content-area a.link,
 #content-area a.link:hover,
 #content-area a.link:focus {
   border-bottom: 0;
-  color: #0d46db;
+  color: var(--argox-blue);
   font-weight: 500;
 }
 
-/* On-blue Accent, for the same links in dark mode. */
 .dark #content-area a.link,
 .dark #content-area a.link:hover,
 .dark #content-area a.link:focus {
-  color: #9fc2ff;
+  color: var(--argox-on-blue-accent);
+}
+
+/* ------------------------------------------------- 01 · The Navy strip
+   The band above the header, as on argox.africa: ArgoX, the Netstreet
+   endorsement and the service line, in mono capitals. */
+#banner,
+#banner > div {
+  background: var(--argox-navy);
+  border: 0;
+}
+
+#banner,
+#banner p,
+#banner a,
+#banner span {
+  color: var(--argox-on-blue-soft);
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+#banner a {
+  color: #ffffff;
+  border-bottom: 0;
+  text-decoration: none;
+}
+
+#banner a:hover {
+  color: var(--argox-on-blue-accent);
+}
+
+/* ------------------------------------------------ 02 · Bands on blue
+   Pages are composed in horizontal bands. These two carry ArgoX Blue with
+   the slow wave lines behind them: the hero at the top of a page, and the
+   closing band above the footer. */
+.argox-band {
+  position: relative;
+  overflow: hidden;
+  margin: 0 0 2.5rem;
+  padding: 2.75rem 2.25rem 3rem;
+  border-radius: var(--argox-radius);
+  background-color: var(--argox-blue);
+  background-image: url("/images/waves.svg");
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: 100% 100%;
+  color: #ffffff;
+}
+
+.argox-band--closing {
+  margin: 3rem 0 0;
+}
+
+.argox-band .argox-eyebrow {
+  margin: 0 0 1.1rem;
+  color: var(--argox-on-blue-accent);
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.argox-band .argox-title {
+  margin: 0;
+  max-width: 24ch;
+  font-size: clamp(30px, 3.6vw, 44px);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.argox-band .argox-title em {
+  font-style: normal;
+  color: var(--argox-on-blue-accent);
+}
+
+.argox-band .argox-lead {
+  margin: 1.1rem 0 0;
+  max-width: 62ch;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--argox-on-blue-text);
+}
+
+.argox-band .argox-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.75rem 0 0;
+}
+
+/* White button for the main action, ghost button beside it. */
+#content-area .argox-band a.argox-btn,
+#content-area .argox-band a.argox-btn:hover {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 20px;
+  border-radius: var(--argox-radius);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 0;
+  transition: background-color 0.15s cubic-bezier(0.2, 0.7, 0.2, 1), color 0.15s;
+}
+
+#content-area .argox-band a.argox-btn {
+  background: #ffffff;
+  color: var(--argox-blue);
+}
+
+#content-area .argox-band a.argox-btn:hover {
+  background: var(--argox-on-blue-text);
+  color: var(--argox-blue-2);
+}
+
+#content-area .argox-band a.argox-btn--ghost {
+  background: transparent;
+  color: #ffffff;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+}
+
+#content-area .argox-band a.argox-btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+/* ------------------------------------------------ 03 · Navy panel
+   The deep panel used inside light sections, as on the website. */
+.argox-panel {
+  margin: 2rem 0;
+  padding: 1.75rem 1.75rem 1.9rem;
+  border-radius: var(--argox-radius);
+  background: var(--argox-navy);
+  color: #ffffff;
+}
+
+.argox-panel .argox-eyebrow {
+  margin: 0 0 0.6rem;
+  color: var(--argox-on-blue-accent);
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.argox-panel p {
+  margin: 0;
+  color: var(--argox-on-blue-text);
+  line-height: 1.6;
+}
+
+.argox-panel strong {
+  color: #ffffff;
+}
+
+/* ------------------------------------------------ 04 · Footer Blue
+   The footer is the last band on the page. */
+#footer {
+  background: var(--argox-foot);
+  border-top: 0;
+}
+
+#footer,
+#footer p,
+#footer span,
+#footer div {
+  color: var(--argox-foot-dim);
+}
+
+#footer a {
+  color: var(--argox-foot-ash);
+  border-bottom: 0;
+}
+
+#footer a:hover {
+  color: #ffffff;
+}
+
+#footer hr,
+#footer [class*="border"] {
+  border-color: var(--argox-foot-hair);
+}
+
+/* The footer is where ArgoX introduces itself, so it carries the lockup
+   with "A Netstreet company" rather than the plain wordmark. */
+#footer img {
+  content: url("/logo/argox-netstreet-white.svg");
+  height: 42px;
+  width: auto;
 }

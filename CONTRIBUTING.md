@@ -29,6 +29,28 @@ ArgoX sounds like a capable engineer explaining things to a business owner: plai
 - Images live in `/images/`, are referenced root-relative, and always have alt text.
 - Add every new page to `navigation` in `docs.json`, or it will not appear in the sidebar.
 
+## Bands
+
+Section landing pages open with an ArgoX Blue band. Keep them to landing pages: reference pages
+stay on white.
+
+```mdx
+<div className="argox-band">
+  <p className="argox-eyebrow">Software · Data · Automation · AI · Cloud</p>
+  <p className="argox-title">We start with the problem, not the <em>technology</em>.</p>
+  <p className="argox-lead">One or two sentences, no more.</p>
+  <div className="argox-actions">
+    <a className="argox-btn" href="/products/overview">See the products →</a>
+    <a className="argox-btn argox-btn--ghost" href="/services/overview">See the services →</a>
+  </div>
+</div>
+```
+
+- `<em>` marks the one On-blue Accent word in the headline. Use it once, or not at all.
+- `argox-band--closing` is the closing band above the footer. One per page at most.
+- `argox-panel` is the Navy panel for a short, emphasised block inside a light section.
+- One primary button per page: the white `argox-btn`. The ghost button sits beside it.
+
 ## Release notes
 
 One `<Update>` per release, newest first, on the page for that area:
