@@ -94,8 +94,9 @@
   "navbar": {
     "links": [
       {
-        "label": "argox.africa",
-        "href": "https://argox.africa"
+        "label": "Back to argox.africa",
+        "href": "https://argox.africa",
+        "icon": "arrow-left"
       }
     ],
     "primary": {
@@ -172,6 +173,10 @@
       {
         "header": "Company",
         "items": [
+          {
+            "label": "Back to argox.africa",
+            "href": "https://argox.africa"
+          },
           {
             "label": "About ArgoX",
             "href": "https://argox.africa/about"
