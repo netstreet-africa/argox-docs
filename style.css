@@ -1,4 +1,5 @@
-/* ArgoX brand overrides. Loaded on every page automatically by Mintlify.
+/* ArgoX brand overrides. Served at /style.css and loaded on every page
+   automatically by Mintlify.
    Colours and roles come from the ArgoX Brand Manual v1.0.
    Keep this file small: use docs.json keys first, then Tailwind classes, then this. */
 
