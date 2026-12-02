@@ -1,0 +1,19 @@
+/* ArgoX brand overrides. Loaded on every page automatically by Mintlify.
+   Keep this file small: use docs.json keys first, then Tailwind classes, then this. */
+
+/* Text links are ArgoX Blue at weight 500, and are never underlined.
+   Mintlify's default inline link draws a 1px bottom border; the brand does not. */
+#content-area a.link,
+#content-area a.link:hover,
+#content-area a.link:focus {
+  border-bottom: 0;
+  color: #0d46db;
+  font-weight: 500;
+}
+
+/* On-blue Accent, for the same links in dark mode. */
+.dark #content-area a.link,
+.dark #content-area a.link:hover,
+.dark #content-area a.link:focus {
+  color: #9fc2ff;
+}

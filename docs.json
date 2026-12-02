@@ -1,72 +1,184 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mintlify Starter Kit",
+  "name": "ArgoX",
+  "description": "Documentation for ArgoX products and services. ArgoX builds custom software, data and analytics, automation and AI, and moves businesses to the cloud.",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#0D46DB",
+    "light": "#9FC2FF",
+    "dark": "#0B3DB0"
   },
   "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
+  "logo": {
+    "light": "/logo/argox-ink.svg",
+    "dark": "/logo/argox-white.svg",
+    "href": "https://argox.africa"
+  },
+  "fonts": {
+    "heading": {
+      "family": "IBM Plex Sans",
+      "weight": 600
+    },
+    "body": {
+      "family": "IBM Plex Sans",
+      "weight": 400
     }
   },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+  "appearance": {
+    "default": "light"
+  },
+  "search": {
+    "prompt": "Search the ArgoX docs"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get started",
+            "icon": "compass",
+            "pages": [
+              "index",
+              "get-started/how-we-work",
+              "get-started/support"
+            ]
+          },
+          {
+            "group": "Products",
+            "icon": "grid-2",
+            "pages": [
+              "products/overview",
+              "products/waitron",
+              "products/hovio",
+              "products/movilo",
+              "products/sentrix"
+            ]
+          },
+          {
+            "group": "Services",
+            "icon": "compass-drafting",
+            "pages": [
+              "services/overview",
+              "services/software-development",
+              "services/automation",
+              "services/ai",
+              "services/data-and-analytics",
+              "services/cloud-migration"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Release notes",
+        "groups": [
+          {
+            "group": "Release notes",
+            "icon": "clock-rotate-left",
+            "pages": [
+              "release-notes/overview",
+              "release-notes/products",
+              "release-notes/website"
+            ]
+          }
+        ]
+      }
+    ]
   },
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
+        "label": "argox.africa",
+        "href": "https://argox.africa"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "Talk to us",
+      "href": "https://argox.africa/contact"
     }
   },
   "contextual": {
     "options": [
       "copy",
       "view",
-      "chatgpt",
       "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+      "chatgpt",
+      "mcp"
     ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+      "website": "https://argox.africa"
+    },
+    "links": [
+      {
+        "header": "Products",
+        "items": [
+          {
+            "label": "Waitron",
+            "href": "/products/waitron"
+          },
+          {
+            "label": "Hovio",
+            "href": "/products/hovio"
+          },
+          {
+            "label": "Movilo",
+            "href": "/products/movilo"
+          },
+          {
+            "label": "Sentrix",
+            "href": "/products/sentrix"
+          }
+        ]
+      },
+      {
+        "header": "Services",
+        "items": [
+          {
+            "label": "Software development",
+            "href": "/services/software-development"
+          },
+          {
+            "label": "Automation",
+            "href": "/services/automation"
+          },
+          {
+            "label": "AI",
+            "href": "/services/ai"
+          },
+          {
+            "label": "Data and analytics",
+            "href": "/services/data-and-analytics"
+          },
+          {
+            "label": "Cloud migration",
+            "href": "/services/cloud-migration"
+          }
+        ]
+      },
+      {
+        "header": "Company",
+        "items": [
+          {
+            "label": "About ArgoX",
+            "href": "https://argox.africa/about"
+          },
+          {
+            "label": "Talk to us",
+            "href": "https://argox.africa/contact"
+          },
+          {
+            "label": "A Netstreet company",
+            "href": "https://netstreet.africa"
+          },
+          {
+            "label": "Legal",
+            "href": "https://argox.africa/legal"
+          }
+        ]
+      }
+    ]
   }
 }

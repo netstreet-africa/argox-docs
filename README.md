@@ -1,55 +1,66 @@
-# Mintlify Starter Kit
+# ArgoX docs
 
-Use the starter kit to get your docs deployed and ready to customize.
+The documentation site for ArgoX (Pty) Ltd: the four products we build and run, the five services we deliver, and the release notes for both. Built with [Mintlify](https://mintlify.com).
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+Live site: not connected yet. See [Publishing](#publishing).
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
-
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
-
-## AI-assisted writing
-
-Set up your AI coding tool to work with Mintlify:
+## Run it locally
 
 ```bash
-npx skills add https://mintlify.com/docs
+npx mint@latest dev
 ```
 
-This command installs Mintlify's documentation skill for your configured AI tools like Claude Code, Cursor, Windsurf, and others. The skill includes component reference, writing standards, and workflow guidance.
+Then open http://localhost:3000. The preview reloads as you save.
 
-See the guides for [Claude Code](https://www.mintlify.com/docs/guides/claude-code), [Codex](https://www.mintlify.com/docs/guides/codex), [Cursor](https://www.mintlify.com/docs/guides/cursor), and [Devin Desktop](https://www.mintlify.com/docs/guides/devin-desktop) for tool-specific setup.
+Before you commit:
 
-## Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
-
-```
-npm i -g mint
+```bash
+npx mint@latest validate       # fails on errors, prints warnings too
+npx mint@latest broken-links   # checks internal links
 ```
 
-Run the following command at the root of your documentation, where your `docs.json` is located:
+## What is where
 
-```
-mint dev
-```
+| Path | What it holds |
+| --- | --- |
+| `docs.json` | Site config: theme, brand colours, fonts, navigation, navbar and footer |
+| `index.mdx` | The home page |
+| `get-started/` | How we work, and support |
+| `products/` | Waitron, Hovio, Movilo and Sentrix |
+| `services/` | Software development, automation, AI, data and analytics, cloud migration |
+| `release-notes/` | Product releases, and website and docs releases |
+| `logo/`, `favicon.svg` | The ArgoX wordmark (ink and white) and the app icon |
+| `images/products/` | The real product screens, taken from the website |
 
-View your local preview at `http://localhost:3000`.
+Pages are MDX. The path is the URL: `products/waitron.mdx` serves at `/products/waitron`. A page that is not listed in `docs.json` does not appear in the sidebar.
 
-## Publishing changes
+## Writing
 
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the house style and the release-note format. The short version: South African English, plain short sentences, sentence case headings, and never describe a feature that does not exist yet.
 
-## Need help?
+## Brand
 
-### Troubleshooting
+Colours, type and the rest come from the ArgoX Brand Manual. The values used here:
 
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
+| | |
+| --- | --- |
+| ArgoX Blue | `#0D46DB` |
+| Blue Hover | `#0B3DB0` |
+| On-blue Accent (dark mode) | `#9FC2FF` |
+| Type | IBM Plex Sans, weights 400, 500 and 600 |
 
-### Resources
-- [Mintlify documentation](https://mintlify.com/docs)
+The logo files are copied from the website and are final. Don't redraw or restyle them.
+
+## Publishing
+
+A push to `main` deploys the site **once the repository is connected to Mintlify**. That connection has not been made yet. To make it:
+
+1. Sign in at [mintlify.com](https://mintlify.com) with the ArgoX account.
+2. Connect this repository, `netstreet-africa/argox-docs`, and set `main` as the deploy branch.
+3. Point `docs.argox.africa` at the site (`npx mint@latest add-domain`).
+
+Until then, `npx mint@latest dev` is the only way to see it.
+
+---
+
+ArgoX (Pty) Ltd, registration number 2026/964484/07. A Netstreet company.

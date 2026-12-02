@@ -1,0 +1,6 @@
+.mintlify/
+node_modules/
+.DS_Store
+
+# Brand source material, not part of the published site
+*.pdf
