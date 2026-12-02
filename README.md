@@ -2,7 +2,7 @@
 
 The documentation site for ArgoX (Pty) Ltd: the four products we build and run, the five services we deliver, and the release notes for both. Built with [Mintlify](https://mintlify.com).
 
-Live site: not connected yet. See [Publishing](#publishing).
+Live site: **[docs.argox.africa](https://docs.argox.africa)**
 
 ## Run it locally
 
@@ -58,13 +58,17 @@ Footer Blue footer carrying the lockup with "A Netstreet company". The band clas
 
 ## Publishing
 
-A push to `main` deploys the site **once the repository is connected to Mintlify**. That connection has not been made yet. To make it:
+A push to `main` deploys the site. The repository is connected to the Mintlify deployment
+`argo-x`, with `main` as the deploy branch and no content directory, so everything at the
+root of this repository is published.
 
-1. Sign in at [mintlify.com](https://mintlify.com) with the ArgoX account.
-2. Connect this repository, `netstreet-africa/argox-docs`, and set `main` as the deploy branch.
-3. Point `docs.argox.africa` at the site (`npx mint@latest add-domain`).
+| | |
+| --- | --- |
+| Custom domain | [docs.argox.africa](https://docs.argox.africa) |
+| Mintlify domain | [argo-x.mintlify.app](https://argo-x.mintlify.app) |
+| Deploy branch | `main` |
 
-Until then, `npx mint@latest dev` is the only way to see it.
+A commit with no file changes is skipped, so an empty commit will not force a redeploy.
 
 ---
 
