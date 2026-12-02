@@ -113,6 +113,11 @@
       "mcp"
     ]
   },
+  "integrations": {
+    "gtm": {
+      "tagId": "GTM-KZLCPQ3L"
+    }
+  },
   "footer": {
     "socials": {
       "website": "https://argox.africa"
