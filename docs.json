@@ -8,7 +8,7 @@
     "light": "#9FC2FF",
     "dark": "#0B3DB0"
   },
-  "favicon": "/favicon.svg",
+  "favicon": "/images/argox-favicon.svg",
   "background": {
     "color": {
       "light": "#F7F8FA",
