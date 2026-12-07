@@ -250,6 +250,19 @@
   background-size: contain;
 }
 
+/* The footer social icons are Font Awesome glyphs drawn as a CSS mask, so they
+   take their colour from background-color, not from fill or color. Tailwind's
+   grey reads as dirt on Footer Blue, so paint them white. The attribute match
+   keeps this off the "Powered by" mark, which is a real filled SVG and would
+   gain a white box. */
+#footer a svg[style*="mask-image"] {
+  background-color: #ffffff !important;
+}
+
+#footer a:hover svg[style*="mask-image"] {
+  background-color: var(--argox-on-blue-soft) !important;
+}
+
 /* The manual sets 31px as the smallest the full logo may be shown. */
 #navbar img,
 header img[alt$="logo"] {
