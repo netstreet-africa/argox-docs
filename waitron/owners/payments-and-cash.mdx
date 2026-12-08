@@ -1,0 +1,103 @@
+---
+title: "Set up payment types and check your cash-ups"
+sidebarTitle: "Payments and cash-ups"
+description: "Add payment types such as EFT or vouchers, ask for card slip references, find a card payment, and check each Z-report, end of day and cash variance in Waitron."
+icon: "money-bill"
+keywords: ["Waitron", "payment types", "tenders", "card", "cash", "EFT", "SnapScan", "voucher", "card slip", "cash-up", "Z-report", "end of day", "variance", "refunds"]
+---
+
+Your staff take payments and cash up on the till. In the back office you decide which ways of paying the tills offer, and you check what each drawer took and held. This page shows you how to add payment types, how to keep track of card payments, how expected cash is worked out, and where to read cash-ups and Z-reports.
+
+## Payment types
+
+Every till offers **Cash**, **Card** and **Other**. The payment types you add on **Payment types** come after them when staff choose **Pay**, on every till: browser tills, an in-store hub's tills, and Android tills after their next sync.
+
+Card machines are separate from Waitron. Staff take the payment on your card machine, then record it on the till with **Card**.
+
+### Add a payment type
+
+<Steps>
+  <Step title="Name it">
+    On **Payment types**, under **Add a payment type**, type its **Name**, such as "SnapScan", "Zapper", "EFT" or "Voucher". Set its **Order on the till**.
+  </Step>
+  <Step title="Ask for a reference, if you need one">
+    Tick **Ask for a reference** if staff must type the SnapScan or EFT reference, or the voucher number. The till then won't take the payment without it. The reference prints on the receipt and shows in reports.
+  </Step>
+  <Step title="Say whether it goes in the drawer">
+    Tick **Counts as cash in the drawer** for something kept in the till, such as paper vouchers. It is then part of the cash the drawer should hold at cash-up.
+  </Step>
+  <Step title="Save">
+    Choose **Add payment type**.
+  </Step>
+</Steps>
+
+Reports, cash-ups and Z-reports show takings by payment type. Payment types are never deleted. **Switch off** takes one off the tills and keeps the payments already taken with it. **Switch on** brings it back. Renaming a payment type doesn't change the name on payments already taken.
+
+### Card slip references and photos
+
+Under **Card payments**, **Reference on the Card button** decides whether the till asks for the approval code or slip number from the card machine's slip:
+
+- **Off: don't ask**
+- **Optional: ask, may be left out**
+- **Required: no card payment without it**
+
+After a card payment, browser tills in the cloud and Android tills also offer to take a photo of the slip. Only owners and managers can see it, on this page. Waitron never keeps card numbers.
+
+### Find a card payment
+
+To match a card payment to a slip or a bank statement, type the approval code, slip number or amount, such as "150.00", under **Find a card payment by its reference or amount**. The results show when it was taken, the sale, the amount, the reference, who took it and the slip photo.
+
+## Cash drawers
+
+How the drawers work at each site (shared, per till or per cashier) is set on the site's till settings. See [Drawers and the business day →](/waitron/owners/sites-and-tills#drawers-and-the-business-day).
+
+During a shift, cashiers and managers can make a **cash drop**, taking cash to the safe, or a **paid-out**, paying cash for a purchase. A manager approves every paid-out. Waitron records who, when, how much and why for each one.
+
+### Expected cash
+
+At cash-up, the till counts what the drawer should hold:
+
+<Steps>
+  <Step title="Start with the float">
+    The opening float.
+  </Step>
+  <Step title="Add the cash taken">
+    Cash payments, and payment types that count as cash.
+  </Step>
+  <Step title="Take off what went out">
+    Cash drops, paid-outs, cash refunds and cash paid out for returned empties.
+  </Step>
+</Steps>
+
+The difference between the expected cash and what the cashier counted is the variance.
+
+## Cash-ups and Z-reports
+
+Every cash-up makes a Z-report with its own Z number. To read them, go to **Reports**, choose your dates and site, and look at the **Cash-ups** card. Each row shows the Z number, the business day, when it closed, the site, the drawer, who cashed up, the takings, refunds, drops, paid-outs, cash expected, counted and the variance.
+
+Choose a cash-up to open its Z-report. It shows:
+
+- **Takings by payment type**: the payments and takings for each.
+- **Cash drawer**: the opening float, cash taken, cash refunds, expected cash, counted and variance.
+- **Cash drops** and **Paid-outs**, each with who made it and who approved it.
+- **Refunds**, with the sale, the reason, who approved it and the credit note.
+
+A Z-report prints at cash-up when the site is set to print it. Printed again later, it says COPY.
+
+### End of day
+
+Choose a cash-up's business day to open **End of day** for that site. It lists every drawer cashed up that business day, with the day's takings by payment type, the cash expected, counted and the variance across all of them.
+
+The business day ends at the time you set for each site, so a late night's sales after midnight can count to the day before.
+
+## Refunds
+
+On the till, cashiers and managers refund a sale from its receipt, and a manager approves every refund. Cash for a refund comes out of the refunding till's drawer, and the expected cash drops by it.
+
+### Refunds at other sites
+
+A till refunds the sales of its own site. If you have more than one site, the owner can let tills refund or exchange a sale made at any of your sites. Go to **Tax invoices**, open **Credit notes and refunds**, and tick the box under **Refunds at other sites**. The cash comes out of the refunding till's drawer, and the goods go back on its shelf.
+
+This doesn't cover a site that trades on an in-store hub: refund those sales on that hub. Android tills need a connection to refund another site's sale.
+
+For a list of refunds and credit notes, see [Reports and tax invoices →](/waitron/owners/reports-and-invoices#credit-notes-and-refunds).

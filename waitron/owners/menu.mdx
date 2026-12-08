@@ -1,0 +1,142 @@
+---
+title: "Set up your menu, services or products"
+sidebarTitle: "Menu, services or products"
+description: "Add categories, items, prices, barcodes, VAT, modifiers, recipes and pack sizes in the Waitron back office, so the tills sell exactly what you offer."
+icon: "utensils"
+keywords: ["Waitron", "menu", "services", "products", "items", "categories", "modifiers", "barcode", "VAT", "recipe", "plate cost", "pack size", "age-restricted"]
+---
+
+Everything the tills sell comes from one list in the back office. A restaurant or bar calls it the **Menu**, a car wash or salon calls it **Services**, and a shop calls it **Products**. This page uses "menu" and "item" for all of them. Here you add categories and items, set their prices and VAT, add choices such as "Steak doneness", and, if you keep stock, link each item to what it uses.
+
+<Tabs>
+  <Tab title="Restaurant">
+    <Frame caption="A restaurant's menu, with each item's plate cost and food cost">
+      <img src="/images/products/waitron/back-office-menu.webp" alt="The Menu page in the Waitron back office, with category tabs above cards that show each dish's photo, price, plate cost and food cost percentage" />
+    </Frame>
+  </Tab>
+  <Tab title="Car wash">
+    <Frame caption="A car wash's services, in categories such as Washes and Extras">
+      <img src="/images/products/waitron/back-office-services.webp" alt="The Services page in the Waitron back office, with category tabs above cards for each wash and its price" />
+    </Frame>
+  </Tab>
+</Tabs>
+
+## How the menu is organised
+
+The menu is a set of categories, such as Starters, Burgers, Washes or Retail, and each item belongs to one. The tills show the categories as tabs, in the same order.
+
+Each category says where its items are made:
+
+- **Kitchen** or **Bar**: the item goes to that station's kitchen display and ticket printer when an order is sent.
+- **Not made: sold off the shelf**: for bottles, cans, ice and anything else you hand over as it is. These items never go to the kitchen display or a ticket printer.
+
+## Find an item
+
+At the top of the page, search by **Name, barcode or SKU**. Narrow the list to **On sale**, **Hidden** or both, and to where items are made: **Kitchen**, **Bar** or **Off the shelf**. Then choose **Apply**. The category tabs below the search show each category's items.
+
+## Add a category
+
+<Steps>
+  <Step title="Open the categories">
+    Choose **Categories** at the top of the page.
+  </Step>
+  <Step title="Fill in the category">
+    Under **Add category**, give it a **Name** and choose where it is **Made in**. Tick the over-18s box for liquor or tobacco.
+  </Step>
+  <Step title="Save it">
+    Choose **Add category**.
+  </Step>
+</Steps>
+
+To change a category later, open its settings on the menu page. There you change **Made in** and **For over-18s only**. **Hide category** takes the whole category off the tills without deleting it, and **Show category** puts it back.
+
+## Add an item
+
+<Steps>
+  <Step title="Open the form">
+    Choose **Add item** at the top of the page. It reads **Add service** or **Add product** for some kinds of business.
+  </Step>
+  <Step title="Fill in the basics">
+    Choose the **Category**, and type the **Name** and the **Price (incl. VAT)**. A **Description** is optional.
+  </Step>
+  <Step title="Add the barcode and VAT">
+    Scan or type the barcode, and add your SKU if you use one. Under **VAT**, choose **Standard-rated** (your business's VAT rate), **Zero-rated** or **Exempt**.
+  </Step>
+  <Step title="Choose how it is sold">
+    Tick **For over-18s only** if the till must check the customer's age. Tick **Keep stock of it as itself** for something you buy and sell as it is, such as a bottle or a can, and enter its cost per unit.
+  </Step>
+  <Step title="Save it">
+    Choose the button at the bottom of the form. Then choose **Edit** on the item's card to add a photo, modifiers and a recipe.
+  </Step>
+</Steps>
+
+Prices in Waitron always include VAT. When your business is registered for VAT, receipts and reports work out the VAT from each item's VAT setting.
+
+If the Deposits module is on, the form also asks for a **Deposit per unit**, such as a returnable bottle or crate. The till adds the deposit as its own line, which is standard-rated.
+
+### Barcodes
+
+You can scan a barcode into the form or type it. Waitron checks the check digit of the usual product barcodes (EAN-13, UPC-A, EAN-8 and UPC-E) and refuses one that is mistyped. Your own shelf labels in Code 128 or Code 39 are taken as they are. A barcode can belong to only one item on sale at a time.
+
+### Age-restricted items
+
+An item marked **For over-18s only** makes the till ask "Is the customer 18 or older?" once per sale. If you set licensed hours for a site, the till sells these items only in those hours. A pack size of an age-restricted product is age-restricted too. See [Licensed hours →](/waitron/owners/sites-and-tills#licensed-hours-for-age-restricted-items).
+
+## Change an item
+
+Choose **Edit** on an item's card to open its page. There you can:
+
+- **Add a photo.** Guests see it on the guest menu and, for a service, on the booking link.
+- **Change the details**: name, category, price, description, barcode, SKU, VAT and the over-18s setting.
+- **Take it off sale.** Untick **Available for sale** to hide it from the tills without deleting it. Its sales history stays.
+- **Choose its modifiers**: tick the modifier groups that apply.
+- **Set its recipe**, if you keep stock.
+
+## Modifiers
+
+A modifier group is a set of choices the till asks for when someone orders an item, such as "Steak doneness" or "Extras". Some choices can cost more.
+
+<Steps>
+  <Step title="Create the group">
+    On the menu page, under **Modifier groups**, give the group a **Name**.
+  </Step>
+  <Step title="Set how many choices">
+    Set **Min** and **Max**: the fewest and the most options the person may choose.
+  </Step>
+  <Step title="List the options">
+    Under **Options**, put one option on each line. Add a price after a bar for options that cost extra, for example `Add cheese | 15`.
+  </Step>
+  <Step title="Save and assign it">
+    Choose **Add modifier group**. Then open each item that uses it and tick the group under **Modifiers**.
+  </Step>
+</Steps>
+
+## Recipes and plate cost
+
+If the Stock module is on, each item can have a recipe: the ingredients it uses and how much of each. Under **Recipe** on the item's page, choose each ingredient and type the quantity. Each sale then takes those quantities off the stock at the site that sold it.
+
+Waitron works out the item's plate cost from the ingredients' costs, and shows the plate cost and food cost percentage on its card. The food cost badge is green at 30% or less, amber up to 35% and red above that.
+
+Add your ingredients first. See [Stock →](/waitron/owners/stock).
+
+## Pack sizes
+
+For something you stock as itself, such as a can of cola, you can sell several pack sizes from the same stock: a single, a 6-pack and a case. Each pack size has its own price and barcode, and takes the right number of units from stock.
+
+<Steps>
+  <Step title="Stock the item as itself">
+    On the item's page, under **Stock**, enter the **Cost per unit** and choose **Stock it as itself**. Skip this if you ticked **Keep stock of it as itself** when you added it.
+  </Step>
+  <Step title="Add a pack size">
+    Under **Add a pack size**, give it a **Name**, the number of units it holds, its **Price (incl. VAT)**, and its barcode and SKU.
+  </Step>
+  <Step title="Save it">
+    Choose **Add pack size**. The table above the form lists every size with its price per unit.
+  </Step>
+</Steps>
+
+## Related
+
+- [Stock →](/waitron/owners/stock): ingredients, suppliers and stock counts.
+- [Bookings and schedule →](/waitron/owners/bookings): how long a service takes and who does it.
+- [Car wash →](/waitron/owners/car-wash): prices for each vehicle size.

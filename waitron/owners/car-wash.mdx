@@ -1,0 +1,118 @@
+---
+title: "Set up and run a car wash"
+sidebarTitle: "Car wash"
+description: "Set up a Waitron car wash: vehicle sizes, a price grid, bays, washers and their pay, pre-inspections, collection PINs, dealer stock and the bay board."
+icon: "car"
+keywords: ["Waitron", "car wash", "valet", "vehicle sizes", "price grid", "bays", "washers", "pay rules", "tips", "pay out washers", "pre-inspection", "collection PIN", "dealer stock", "bay board"]
+---
+
+A car wash works through a queue and a set of bays instead of tables. Staff check each car in by its licence disc, washers tap onto the cars they wash, and the till pays them out of the drawer. This page shows you how to set up a car wash in the back office: vehicle sizes and prices, bays, washers and their pay, pre-inspections and collection PINs. It also shows you where to follow washers' earnings.
+
+The Car wash module needs "Car wash: vehicles, bays, washers" in your plan.
+
+<Frame caption="Washers' earnings and the price grid">
+  <img src="/images/products/waitron/back-office-car-wash.webp" alt="The Car wash page in the Waitron back office, with cars collected, washers' earnings, tips and what is still to pay out above each washer's earnings and the price grid" />
+</Frame>
+
+## Set up a car wash
+
+A business created as a car wash starts with examples to change or remove: four vehicle sizes, a Washes category with three services, an example price grid, three bays, washers paid 30% of each wash, and a "10th wash free" card for each car. If you change your kind of business to Car wash later, the **Modules** page offers to add the same starter set-up.
+
+To set up a car wash yourself, or to check the starter set-up, work through these steps:
+
+<Steps>
+  <Step title="Set the site's till mode">
+    On the site's till settings, choose the **Car wash** till mode. The till then opens on the queue and the bays. [Sites and tills →](/waitron/owners/sites-and-tills#till-mode)
+  </Step>
+  <Step title="Add your washes and extras">
+    Add your services to the menu, in categories such as Washes and Extras. [Menu, services or products →](/waitron/owners/menu)
+  </Step>
+  <Step title="Set the vehicle sizes and price grid">
+    On **Car wash**, set your vehicle sizes and each service's price for each size.
+  </Step>
+  <Step title="Add your bays">
+    Add each wash bay under **Chairs, rooms and bays** on the **Bookings** page. [Bookings and schedule →](/waitron/owners/bookings#chairs-rooms-and-bays)
+  </Step>
+  <Step title="Add your washers and their pay">
+    Add each washer on **Staff** with the **Washer** role, and set the pay rules on **Car wash**. [Staff →](/waitron/owners/staff)
+  </Step>
+  <Step title="Choose pre-inspections and collection PINs">
+    Decide whether cars need a pre-inspection, and whether customers need a PIN to collect their car.
+  </Step>
+</Steps>
+
+## Vehicle sizes
+
+Waitron starts with four sizes: Small, Medium / Sedan, SUV / Bakkie, and Large / Minibus. Under **Vehicle sizes**, add another with its **Name** and **Order**, and choose **Add size**. **Switch off** takes a size off the till.
+
+## The price grid
+
+The **Price grid** sets each service's price for each vehicle size, and how many minutes it takes. Type the prices and minutes for a service, and choose **Save** on its row.
+
+- The till charges the grid's price for the car's size. A size left blank sells the service at its menu price.
+- Anything on a car wash sale that isn't on the grid is retail, such as a cold drink or an air freshener. Washers earn nothing on it.
+- A smaller size at the till, or a price set by hand, needs a manager's PIN or card.
+- The minutes give the bay board its ready times until it has learned from real washes.
+
+## Washers' pay rules
+
+Washers earn on each service they work on. Under **Washers' pay rules**, add a rule for a **Service**, a **Size**, both or neither, and choose how it pays:
+
+- **A fixed amount per car**, or
+- **A percentage of the net (ex VAT, after discounts)**.
+
+Choose **Add rule**. For each service on a car, the most specific rule pays: the service on that size, then the service, then the size, then any. The pay is split between the washers on the job by their shares. Removing a rule doesn't change earnings already worked out.
+
+### Earnings, tips and payouts
+
+A washer earns once a job they are on is done and paid. Tips go to the job's washers by their shares, or to one washer, and never into sales. Washers are paid on the price of the wash however the customer pays, prepaid card included.
+
+At the top of **Car wash**, choose **Last 24 hours**, **Last 7 days** or **Last 30 days** to see the cars collected, washers' earnings, tips and what is **Still to pay out**. The **Washers' earnings** table shows each washer's cars, earnings, tips, what was paid out and what is still owed.
+
+Cashiers and managers pay washers out on the till with **Pay out washers**. Each payout comes out of the drawer as a paid-out to that washer, who signs for it with their PIN or card. The cash-up expects it, and the same earnings can't be paid twice. For the steps, see [Using the Waitron till →](/waitron/staff/overview).
+
+## Pre-inspection
+
+A pre-inspection records a car's condition at check-in: each panel and its damage, two to six photos and the customer's sign-off. For each car wash site, under **Pre-inspection**, choose:
+
+- **No pre-inspection**
+- **Offered at check-in**: required for a car getting one of the services you tick.
+- **Required for every car**
+
+A car that needs one isn't washed until it is done. Your staff see the photos. Washers and the public don't.
+
+**Latest pre-inspections** lists the most recent, with their photos. If a customer reports damage, choose **Open claim**. While a claim is open, its photos and sign-off are kept, even if the customer asks to be deleted. Choose **Close claim** when it is settled.
+
+## Collection PIN
+
+A collection PIN is a 4-digit PIN for each car, printed on the customer's job ticket and sent in the check-in and "car ready" messages. Staff hand the car over only once they enter it, or a manager hands it over with a reason, which is kept on the job.
+
+For each site, under **Collection PIN**, choose **As the business type has it** (on for a car wash), **On** or **Off**.
+
+## Vehicles
+
+Waitron keeps one record for each car, by its registration or VIN. A known car brings up its owner, size, history and loyalty card at check-in. Under **Vehicles**, search by registration, VIN, stock number or make.
+
+### Dealer stock and fleets
+
+A new car with no number plates can be checked in by its VIN and the dealer's stock number, under the dealership's account. To list dealer stock in advance, open **Add a vehicle (dealer stock by VIN and stock number)**, fill in the details and choose the **Dealer's or fleet's account**, then choose **Add vehicle**. When the car is registered, its first licence disc puts the new registration on the same record.
+
+A car checked in under a fleet's or dealership's account is charged to that account with the job's order number. See [Accounts on terms →](/waitron/owners/accounts).
+
+## Loyalty and prepaid for cars
+
+A stamp card can count each car's washes, whoever brings it in, such as "every 10th wash of this car free". Tick **A card per vehicle** on the stamp card. A prepaid card or membership sold on a job belongs to that car, and pays for that car only. See [Customers and loyalty →](/waitron/owners/customers-and-loyalty).
+
+## The bay board
+
+The bay board is a screen for the wash area. It shows every bay and the car in it, the queue in arrival order, the cars ready to collect, and an estimated ready time for each car. The estimate comes from how long the same wash took on the same size of car, or from the price grid's minutes until there are enough washes to go on.
+
+To set it up, make a wall board link for the site on the **Bookings** page and open it on the screen. See [Booking hours and the wall board →](/waitron/owners/bookings#booking-hours-and-the-wall-board).
+
+<Frame caption="The bay board, with the bays on the left and the queue on the right">
+  <img src="/images/products/waitron/wall-board.webp" alt="The Waitron bay board in dark mode, with four bays on the left, one of them washing a car, and the queue of cars with their ready times on the right" />
+</Frame>
+
+## Messages to customers
+
+When a job is ready, Waitron can text the car's owner "Your car is ready". A "Car checked in" message is there too, off until you switch it on. You set both under **Messages**. See [Messages →](/waitron/owners/branding-and-messages#messages).

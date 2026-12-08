@@ -1,0 +1,140 @@
+---
+title: "Keep stock, order from suppliers and count stock"
+sidebarTitle: "Stock"
+description: "Track stock on hand in Waitron, record wastage, order from suppliers, receive deliveries, run stock counts and act on stock near its best-before date."
+icon: "box"
+keywords: ["Waitron", "stock", "inventory", "ingredients", "par level", "wastage", "suppliers", "purchase orders", "deliveries", "GRV", "returns", "stock count", "stock take", "variance", "best before", "mark down"]
+---
+
+Waitron keeps a running count of your stock at each site. Each sale takes off what its recipe uses, deliveries add to it, and stock counts correct it. This page shows you how to add stock items, record wastage, order from suppliers and receive deliveries, run a stock count, and deal with stock that is close to its best-before date.
+
+Stock needs the Stock and recipes module. Suppliers, purchase orders and deliveries also need the Purchasing and receiving module. Stock is kept per site, so choose the site in the top bar first.
+
+## Stock on hand
+
+The **Stock** page lists what is **On hand at this site**, with its value at cost. Items below their par level show on the **Live dashboard** under **Low stock**.
+
+### Add a stock item
+
+Under **Add ingredient**, type the **Name**, choose the unit it is counted in, and type the **Cost per unit (R)** and the **Par level**: the level at which you reorder. Choose **Add**.
+
+To link stock items to what you sell, add them to each item's recipe on the menu. For something you buy and sell as it is, such as a can of cola, stock the menu item as itself instead. See [Recipes and plate cost →](/waitron/owners/menu#recipes-and-plate-cost).
+
+### Correct the stock on hand
+
+Under **Stock on hand & stock take**, type the quantities you counted and choose **Save counts**. For a full count with several people, use a stock count instead. See [Stock counts →](#stock-counts).
+
+### Record wastage
+
+Under **Record wastage**, choose the item, type the quantity and the reason, such as "spoiled" or "dropped", and choose **Record**.
+
+## Suppliers and purchase orders
+
+### Add a supplier
+
+Under **Suppliers**, type the supplier's name, email address and phone number, and choose **Add supplier**.
+
+### Order from a supplier
+
+<Steps>
+  <Step title="Create the order">
+    Under **New purchase order**, choose the supplier, and add each item with its quantity and price per unit. Choose **Create PO**.
+  </Step>
+  <Step title="Send it">
+    Send the order to your supplier your usual way, and choose **send** next to it to mark it as sent. Waitron doesn't email it for you.
+  </Step>
+  <Step title="Receive the delivery">
+    When the goods arrive, choose **receive** next to the order.
+  </Step>
+</Steps>
+
+**Purchase orders** lists each order with what was ordered and received. Choose **cancel** for an order you no longer need.
+
+### Record a delivery
+
+On the order's receive page, under **Record a delivery**:
+
+<Steps>
+  <Step title="Fill in the invoice">
+    Type the supplier's invoice number, the invoice date and a note if you like.
+  </Step>
+  <Step title="Enter what arrived">
+    For each line, type what actually arrived and the price on the supplier's invoice. For items that track best-before dates, type the date on the pack.
+  </Step>
+  <Step title="Add anything extra">
+    Add items that came without being ordered under **Also arrived (not on the order)**.
+  </Step>
+  <Step title="Receive">
+    Choose **Receive**.
+  </Step>
+</Steps>
+
+Stock goes up by what arrived, and the invoice price becomes the item's cost. An order can arrive in several deliveries until it is complete. If the rest won't come, choose **Close short**.
+
+**Goods received & variances** lists each delivery's note, ready to print, and its variances: short, over, not ordered, and invoiced at a different price.
+
+### Return goods to a supplier
+
+Under **Returns to supplier**, choose the supplier and, if you like, the delivery the goods came on. Add each item with its quantity and reason, and save. Waitron makes a numbered return note, such as RET-12, ready to print. A return against a delivery is credited at its invoice price.
+
+Only owners and managers receive deliveries and make returns.
+
+## Stock counts
+
+A stock count lets several people count the shelf at once, by scanning or by hand, and then corrects the stock to what was counted.
+
+<Steps>
+  <Step title="Start a count">
+    On **Stock**, choose **Count stock**. Under **Start a count**, give it a **Name**. Count all stock, or only one category's items or one supplier's. Add **Where** it is counted if you like. Choose **Start counting**.
+  </Step>
+  <Step title="Count">
+    Scan barcodes on a phone, tablet or till with a scanner, or type them. Each scan adds the item's units: a can counts 1, its 6-pack counts 6. Use count by hand for loose items, or part of a bottle as a decimal. **Set total** replaces an item's count, everyone's, with the total you type.
+  </Step>
+  <Step title="Finish counting">
+    Choose **Counting done** to hand the count to an owner or manager. **Count more** reopens it.
+  </Step>
+  <Step title="Post it">
+    An owner or manager checks the variances and chooses **Post count**. Tick to set the items nobody counted to 0, if that is right. **Cancel count** drops it.
+  </Step>
+</Steps>
+
+While a count is open, linked tills show **Count stock**, and staff sign in with their PIN to count. Android tills count too, even offline. Staff count blind: they don't see what was expected.
+
+Posting moves each item's stock by its variance at the time it was counted, so sales or deliveries between counting and posting aren't lost. A count posts once and can't be changed after. Its page then becomes the variance report, with what was lost, what was gained and the net variance, ready to print. **Stock counts** lists past counts with their net variance.
+
+### Weigh open bottles
+
+For spirits and other bottles counted in ml, l or each, add the bottle under **Bottle weights**: its size, and what it weighs full and empty. A weighed bottle then counts as the right part of a full one.
+
+## Best-before dates and expiring stock
+
+Beer, cider, ready-to-drinks, cream liqueurs, some wines and fresh goods carry a best-before or use-by date. A retail barcode doesn't hold the date, so Waitron takes it when a delivery arrives.
+
+### Choose what to track
+
+Go to **Stock** and open **Expiring**. Under **Best-before tracking**, tick the items to track, and tick where the dates are use-by dates. Leave spirits off. Set how many days before its date a batch shows as expiring. It is 14 days unless you change it, for the business or for one item.
+
+Then type the date on each tracked line when you receive a delivery. Sales, wastage and returns take from the earliest dates first.
+
+### Act on expiring stock
+
+**Expiring** lists the site's batches near or past their date, oldest first, with what is left, its value at cost and the delivery it came on. For each batch you can:
+
+- **Write off** all of it or a quantity.
+- **Return to supplier**, with the return filled in from the batch's delivery.
+- **Mark down**: give the items that sell it a clearance price until a date, or until the batch is sold. Every till at the site charges it. **End now** ends it. Guest orders from a table QR code keep the menu price.
+- **Correct what is left**, when the batch has a different amount on the shelf.
+
+The **Live dashboard** warns you about stock expiring soon, and the weekly email report has an expiring stock section.
+
+<Warning>
+  A use-by batch past its date shows **Don't sell**. The till still sells the item, because the barcode doesn't show which pack is which. Take it off the shelf, then write it off or return it.
+</Warning>
+
+## Sending stock to a pop-up
+
+Stock goes to a pop-up from its home venue and comes back when the pop-up closes. See [Pop-ups →](/waitron/owners/sites-and-tills#pop-ups).
+
+## Sites with an in-store hub
+
+A site that trades on an in-store hub orders, receives, returns and counts stock on the hub. The back office shows the results once the hub uploads them.

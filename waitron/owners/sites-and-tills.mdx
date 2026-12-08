@@ -1,0 +1,157 @@
+---
+title: "Set up your sites, tills, tables and pop-ups"
+sidebarTitle: "Sites and tills"
+description: "Add sites in Waitron and set each one's till mode, time zone, sign-in, cash drawers, business day, shared tills, tables, licensed hours and pop-up events."
+icon: "shop"
+keywords: ["Waitron", "sites", "venues", "till mode", "time zone", "drawers", "business day", "Z-report", "shared tills", "tables", "QR codes", "licensed hours", "pop-ups"]
+---
+
+A site is one place where you trade: a restaurant, a shop, a car wash or a salon at its own address. Each site has its own tills, cash drawers, stock and settings. This page shows you how to add a site and set how its tills work. It also covers tables, the hours you may sell liquor, and pop-up events such as markets and festivals.
+
+## Your sites
+
+Go to **Sites & devices**. The **Sites** table lists each site with its kind (a venue or a pop-up), its till settings, and when its devices last made contact.
+
+### The account's time zone
+
+Every date and time you and your customers see is shown in your account's time zone. Each site follows it, unless you give the site a time zone of its own on its till settings page.
+
+Only the owner can change the account's time zone. Under **Account time zone**, choose the zone and **Save time zone**.
+
+### Add a site
+
+Only the owner can add a site. Under **Add a site**, type its **Name** and **Address**, and choose **Add site**. Your plan sets how many sites you can have. Pop-ups don't count.
+
+New sites start in the till mode that suits your kind of business: table service for a restaurant or bar, the car wash queue for a car wash, and the counter for the rest. Check the site's settings next.
+
+## Till settings
+
+To open a site's settings, go to **Sites & devices** and choose the link in the site's row under **Till**. The page is called "*Site name*: till and licence". Choose **Save** when you are done. Tills pick up the changes when they next reload or sync.
+
+### Till mode
+
+The **Till mode** sets the screen the till opens on:
+
+| Mode | The till opens on | Suits |
+| --- | --- | --- |
+| **Table service** | The table floor | Restaurants and bars |
+| **Counter** | A new sale. Ring it up, take payment and the next sale starts. A sale can be parked and recalled from open sales. | Shops, bottle stores and takeaways |
+| **Car wash** | The queue and the bays. Cars are checked in by their licence disc. | Car washes |
+
+In every mode, items sold off the shelf never go to the kitchen display or a ticket printer.
+
+### Time zone
+
+The site follows the account's time zone unless you choose another here. Choose the account's zone again to follow the account.
+
+### How staff sign in
+
+Under **Sign in with**, choose:
+
+- **Staff ID and PIN**: staff type their staff ID, press Enter, then type their PIN.
+- **PIN only**: staff type their PIN alone.
+
+A staff card signs a person in either way.
+
+### The site's lock screen picture
+
+The tills' lock screen shows a square picture beside the keypad. To give this site's tills a picture of their own instead of the business's, upload it under **This site's lock screen picture**. Any photo works: Waitron crops it to a square from the middle. The business's picture is set on **Branding**. See [Till lock screen picture →](/waitron/owners/branding-and-messages#till-lock-screen-picture).
+
+## Drawers and the business day
+
+### Drawers
+
+If the **Drawer per till or cashier** module is on, choose how the site's cash drawers work:
+
+- **Shared**: one drawer for all of the site's tills.
+- **Per till**: each till has its own drawer.
+- **Per cashier**: each cashier opens their own drawer with a float, and their sales, refunds, drops and paid-outs go into it. Someone without their own drawer open can't take payments, cash or card, so waiters leave payments to a cashier. A manager can see and cash up any drawer from the till.
+
+An Android till always has its own drawer. Set per cashier, it has one for each cashier who uses it.
+
+Change this between shifts. A drawer that is already open stays open until it is cashed up.
+
+### When the business day ends
+
+Under **The business day ends at**, choose when one trading day ends and the next begins. Sales after midnight and before this time count to the day before, in reports and on Z-reports. A bar that trades late might choose 04:00. Choose 00:00 for the calendar day.
+
+### Printing the Z-report
+
+Tick **Print the Z-report at cash-up** to print it on the till's receipt printer when a shift is cashed up. A Z-report printed again later from the reports says COPY. See [Payments and cash-ups →](/waitron/owners/payments-and-cash).
+
+## Shared tills
+
+When the Tables module is on, these settings decide how several waiters share one till.
+
+| Setting | Choices |
+| --- | --- |
+| **Lock after each Send and each payment** | As the till mode (yes at tables, no at a counter), **Yes** or **No** |
+| **Lock when untouched for** | As the till mode (60 seconds at tables, never at a counter), **30 seconds**, **60 seconds**, **2 minutes** or **Never** |
+| **Other waiters' tables** | **Anyone may add to them**, **Ask a manager** (a manager's PIN or card opens one), or **Not allowed** (only the table's waiter and managers) |
+
+When the till locks, it goes back to the PIN pad and the person is signed out. The open order stays as it was. The till never locks during a payment or while it waits for a manager's PIN.
+
+Whatever you choose, anyone can still see another waiter's order, print its bill and take payment for it. An order can be moved to another table or handed to another waiter with **Move** on the order.
+
+## Tables
+
+The **Tables** page holds the floor layout for the site you have chosen in the top bar. A car wash calls them **Bays** and a salon **Chairs**.
+
+To add tables, type their names under **Add tables**, separated by commas or on separate lines, such as "T1, T2, T3, Patio 1". Set the number of **Seats** and choose **Add**.
+
+Each table has a QR code that guests scan to order from their phones. **Remove** takes a table off the floor and stops its QR code working. **Restore** brings it back. If a table's code has been copied or shared where it shouldn't be, choose **New QR code** to replace it.
+
+### Print table QR codes
+
+If your plan includes scan-to-order, choose **Print table QR codes (scan to order)** to print a card for each table. Each card tells guests to scan the code, order and pay their waiter when they are done. You can add your own logo to the cards on the **Branding** page.
+
+Guests can only order while a till at the site has a shift open. The till refuses age-restricted items from a guest's phone until a waiter has checked the age of the guests at that table. For what guests see, see [Ordering at your table →](/waitron/guests/ordering-at-your-table).
+
+## Licensed hours for age-restricted items
+
+If your liquor licence limits the hours you may sell alcohol, set them here. Outside these hours every till refuses items marked **For over-18s only** and says when sales open again. Nobody can override it.
+
+<Steps>
+  <Step title="Switch them on">
+    On the site's till settings page, under **Licensed hours for age-restricted items**, tick **Sell age-restricted items only in these hours**.
+  </Step>
+  <Step title="Set each day">
+    For each day, tick **Open** and set **From** and **Until**. A closing time before the opening time runs past midnight.
+  </Step>
+  <Step title="Save">
+    Choose **Save**. The page shows the hours that now apply.
+  </Step>
+</Steps>
+
+Waitron suggests 09:00 to 18:00 from Monday to Friday, 09:00 to 14:00 on Saturday, and closed on Sunday. Change them to match your own licence. The hours are in the site's time zone.
+
+Public holidays the site closes on, and its closures, stop these sales for the day. A holiday's special hours limit them to those hours. You set both on the **Bookings** page. See [Public holidays and closures →](/waitron/owners/bookings#public-holidays-and-closures).
+
+## Pop-ups
+
+A pop-up is a short event away from your venues, such as a market, festival or function. It takes stock from one of your venues, trades on its own till, and shows what the event made. The Pop-ups module needs pop-up events in your plan.
+
+Pop-ups don't count as sites on your plan. The tills you link to a pop-up count as devices until you close it.
+
+### Create a pop-up
+
+<Steps>
+  <Step title="Fill in the event">
+    On the **Pop-ups** page, under **New pop-up**, type its **Name**, such as "Rosebank market". Choose its **Home venue**: the venue the stock comes from and goes back to.
+  </Step>
+  <Step title="Set the dates and place">
+    Set the **First day** and **Last day**, and type the **Address** where the event is.
+  </Step>
+  <Step title="Create it">
+    Choose **Create pop-up**.
+  </Step>
+  <Step title="Send stock and link a till">
+    Open the pop-up and use **Send stock** to move stock from the home venue. Then link a till to the pop-up on **Sites & devices**. See [Devices and printers →](/waitron/owners/devices-and-printers).
+  </Step>
+</Steps>
+
+While the pop-up runs, its page shows what it made, its orders, the stock sent, its cash-ups, its linked devices, its top items and its sales by day. Use **Return stock** to send stock back to the home venue at any time.
+
+### Close a pop-up
+
+When the event is over, choose **Close pop-up**. Leave **Return remaining stock** ticked to send what is left back to the home venue. Closing a pop-up stops its tills working and can't be undone. Its report stays.

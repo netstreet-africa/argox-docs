@@ -1,0 +1,92 @@
+---
+title: "Accounts on terms for business customers"
+sidebarTitle: "Accounts on terms"
+description: "Let fleets, dealers and car hire firms buy on credit in Waitron: set terms and credit limits, record payments, follow aged debtors and send monthly statements."
+icon: "briefcase"
+keywords: ["Waitron", "accounts", "on account", "credit", "terms", "fleet", "dealer", "aged debtors", "statements", "credit limit", "hold", "payments received"]
+---
+
+Some business customers buy now and pay at the end of the month: a taxi association, a dealership or a car hire firm. In Waitron, each gets an account. Staff charge sales to it with **On account** at the till, and you send a statement and record what they pay. This page shows you how to set up an account, keep it within its limits, record payments and send statements.
+
+Accounts on terms need the "Accounts on terms" feature in your plan.
+
+<Frame caption="Two accounts, one on hold for being over its credit limit">
+  <img src="/images/products/waitron/back-office-accounts.webp" alt="The Accounts page in the Waitron back office, with what is owed by age above a list of accounts and the rules for holds" />
+</Frame>
+
+## What the Accounts page shows
+
+At the top, **Owed to you** is what all your accounts owe, split by age: **Current**, **30 days**, **60 days** and **90 days and more**. Below, each account shows its status, balance, credit limit and the same split. Find one by name or code.
+
+## Add an account
+
+<Steps>
+  <Step title="Company details">
+    On **Accounts**, open **Add an account**. Type the **Company name** and, if you use one, an **Account code**. Add their VAT number for their tax invoices, a billing contact, an email address for statements, a phone number and the address for statements and tax invoices.
+  </Step>
+  <Step title="Credit limit and terms">
+    Set a **Credit limit**, or leave it empty for none. Under **Terms**, choose **Days after the sale** with the number of days, or **End of the month after**.
+  </Step>
+  <Step title="Who and what may be charged">
+    Under **Which vehicles may be charged**, choose **Any vehicle**, **Only its approved vehicles** (by registration or VIN), or **A dealer's stock** (a stock number on every charge). Tick **Every charge needs their order number** or **Only its approved drivers may charge to it** if they apply.
+  </Step>
+  <Step title="Save">
+    Choose **Add account**.
+  </Step>
+</Steps>
+
+On the account's page, add the approved vehicles under **Approved vehicles** and the people who may charge to it under **Drivers**.
+
+## Charging a sale to an account
+
+At the till, staff choose **On account** when the customer pays, find the account by name or code, give what it asks for, and charge the sale. The sale becomes a full tax invoice to the account, with the account's VAT number on it. Charges to an account never count as cash in the drawer.
+
+The till refuses a charge to a closed account, a charge without the order number when one is needed, and a vehicle or driver the account doesn't approve. On an account that is on hold or over its credit limit, a manager's PIN or card can allow the charge, and Waitron keeps who allowed it.
+
+At a car wash, a car checked in under a fleet's or dealership's account is charged with the car and the job's order number. See [Car wash →](/waitron/owners/car-wash).
+
+## Holds
+
+Under **Holds**, choose when an account goes on hold by itself:
+
+- **Over its credit limit**.
+- **An invoice overdue by more than this many days**. Leave it empty for never.
+
+Choose **Save**. An account comes off hold by itself once it is put right. On hold, the till charges it only with a manager's PIN or card.
+
+You can also put an account on hold by hand: on its page, under **Status**, give a reason and choose **Put on hold**. The till shows the reason. A hold you set stays until you choose **Make active again**. **Close the account** stops all charges to it.
+
+### Charges to check
+
+Android tills and in-store hubs can charge an account while they are offline. If a charge broke the account's rules by the time it reached the cloud, for example because the account went over its limit, it shows under **Charges to check**. Those charges stand: follow them up with the account.
+
+## Record a payment received
+
+<Steps>
+  <Step title="Open the account">
+    Open the account and go to **Record a payment received**.
+  </Step>
+  <Step title="Fill in the payment">
+    Type the **Amount**, choose **How** it was paid (**EFT**, **Cash** or **Card**), and fill in **Received on** and the **Reference**.
+  </Step>
+  <Step title="Choose the invoices">
+    Tick the invoices it pays, or leave them and Waitron pays the oldest first. Anything over stays as credit for the next charges.
+  </Step>
+  <Step title="Save">
+    Choose **Record payment**.
+  </Step>
+</Steps>
+
+Payments received don't touch a till's drawer.
+
+The **Ledger** on the account's page lists every charge, payment, credit note and adjustment, with what is still open on each, and the balance.
+
+### Adjust the balance
+
+For an opening balance, a write-off or a correction, use **Adjust the balance**. Choose **Which way** (**They owe more** or **They owe less**), the amount and the reason, and choose **Adjust**. The adjustment shows on the statement.
+
+## Statements
+
+Each account has a statement for each month. It shows the balance brought forward, every line with a running balance, the balance owing and its age at the month's end.
+
+Open the account's statement for the month. Print it, or save it as a PDF from the print window. Or, under **Email it**, send it to the statement address with the month's tax invoices attached, one for each sale charged.

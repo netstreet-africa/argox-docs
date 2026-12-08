@@ -1,0 +1,167 @@
+---
+title: "Link your tills, kitchen screens and printers"
+sidebarTitle: "Devices and printers"
+description: "Link browsers as Waitron tills and kitchen screens, pair Android tills that trade offline, revoke lost devices and set up your receipt and ticket printers."
+icon: "cash-register"
+keywords: ["Waitron", "devices", "till", "kitchen display", "Android till", "pairing code", "revoke", "unlock PIN pad", "printers", "ESC/POS", "in-store hub"]
+---
+
+A device is a till or a kitchen screen that is linked to one of your sites. Waitron runs on two kinds of till: a browser on a tablet, terminal or laptop, and the Waitron Till app on an Android tablet or all-in-one POS, which keeps trading without internet. This page shows you how to link both, how to look after them, and how to set up the printers they print to.
+
+All of this is on **Sites & devices**, except printers, which have their own page.
+
+## Use a browser as a till or kitchen screen
+
+Do this once on each tablet, terminal or kitchen screen, in the browser you will use there.
+
+<Steps>
+  <Step title="Sign in to the back office on the device">
+    Open the back office in the device's browser and sign in with your email address and password.
+  </Step>
+  <Step title="Open the device card">
+    Go to **Sites & devices** and find **Use this device as a POS or kitchen screen**.
+  </Step>
+  <Step title="Choose what it is">
+    Choose the **Site**, and under **Mode** choose **Point of sale** or **Kitchen display**. Give it a **Device name**, such as "Bar tablet 1".
+  </Step>
+  <Step title="Link it">
+    Choose **Link device & sign out**. The back office signs you out on this device and opens the till or kitchen display. Staff then sign in with their PIN.
+  </Step>
+</Steps>
+
+To link a device to a pop-up, choose the pop-up as the **Site**. To stop using a browser as a till, sign in to the back office on it and choose **Unlink this device**.
+
+<Note>
+  A browser till needs the internet to trade. For a till that keeps working when the internet goes down, use an Android till.
+</Note>
+
+## Android tills
+
+The Waitron Till app runs on an Android tablet or an all-in-one POS, such as a Sunmi. It keeps trading without internet: orders, payments, its own cash drawer and cash-up, and clocking in and out. Whenever it is connected, it uploads its sales to your reports, cash-ups and stock, and picks up changes to the menu, staff and prices.
+
+### What you need
+
+- A device with Android 7.0 or newer, and Android System WebView 99 or newer. On Android 7 to 9, updating Chrome updates the WebView.
+- A tablet of 10 inches or more, used in landscape, shows the menu beside the bill. On a phone, a handheld or a tablet in portrait, the menu and the bill are tabs.
+
+{/* TODO (ArgoX): Recommended tablets and all-in-one POS models, and where to buy them, are not documented. */}
+
+### Install the app
+
+The app isn't in the Play Store. You install it from a file that ArgoX provides.
+
+<Steps>
+  <Step title="Allow the install">
+    On the device, open Android's settings and allow your browser or file manager to install unknown apps.
+  </Step>
+  <Step title="Download and install">
+    Open the download link and install the app. When ArgoX has published one, **Sites & devices** shows a **Download the app** link.
+  </Step>
+  <Step title="Open it">
+    Open **Waitron Till** on the device.
+  </Step>
+</Steps>
+
+Install only the release version of the app from ArgoX at a venue.
+
+{/* TODO (ArgoX): How an owner gets the app's download link when Sites & devices doesn't show one, and how units without Google Play get the WebView update. */}
+
+### Pair a till
+
+<Steps>
+  <Step title="Make a pairing code">
+    On **Sites & devices**, under **Android tills (work offline)**, choose the **Site**, type a **Till name** such as "Front counter", and choose **Make a pairing code**.
+  </Step>
+  <Step title="Enter the code on the till">
+    Open Waitron Till on the device and type the code, or scan the QR code with the till's camera or scanner. The code works once, for 30 minutes.
+  </Step>
+  <Step title="Finish">
+    Choose **Done** to hide the code.
+  </Step>
+</Steps>
+
+A site that trades through an in-store hub can't pair Android tills.
+
+### When a till hasn't connected for a while
+
+An Android till needs to sync now and then. After 7 days without a sync, it shows a warning. After 14 days, it stops trading until it connects again.
+
+### Retire or move a till
+
+<Steps>
+  <Step title="Unlink it on the till">
+    On the till, open **Till settings** and choose **Unlink this till**. This deletes the pairing and everything on the device, so do it once the till has uploaded its sales and the shift is cashed up.
+  </Step>
+  <Step title="Revoke it in the back office">
+    On **Sites & devices**, revoke the till under **Linked devices**. Unlinking on the till doesn't tell the back office, and the till counts towards your plan's devices until you revoke it.
+  </Step>
+</Steps>
+
+## Linked devices
+
+The **Linked devices** table lists every browser linked as a till or kitchen screen, and every Android till. For each one it shows the site, the kind of device, when it was linked and last seen, and how its sync is going. An Android till shows how many records are waiting to upload.
+
+### Revoke a device
+
+Revoke a device that is lost, stolen or retired. A browser stops working at once, even if someone still has the tablet. An Android till stops the next time it connects, and must be paired again to be used.
+
+<Warning>
+  An Android till can't upload anything once it is revoked. Those sales never reach your reports. If the till still has records waiting, connect it and let it sync first, unless it is lost or broken.
+</Warning>
+
+If an Android till is lost or stolen, revoke it, then change every staff member's PIN and re-issue staff cards. The till holds what it needs to check PINs and cards offline, and revoking it doesn't change them.
+
+### Clear a locked PIN pad
+
+After too many wrong PINs, a browser till locks its PIN pad. A manager can choose **Unlock PIN pad** next to it. An Android till handles its own lock on the till.
+
+## Your plan's devices
+
+Each linked browser and each Android till counts as one of your plan's devices. A till linked to a pop-up counts until the pop-up closes. When you reach the limit, revoke a device you no longer use before you link another. See [Plan limits →](/waitron/owners/overview#plan-limits).
+
+## Printers
+
+Waitron prints to receipt printers and ticket printers on your own network. It works with Epson TM, Xprinter and other ESC/POS printers that have a network port or Wi-Fi. USB and Bluetooth printers aren't supported.
+
+{/* TODO (ArgoX): Recommended printer models and where to buy them are not documented. */}
+
+### How printing works
+
+- **Android tills** print to these printers over your network, even without internet. Each till chooses its receipt printer in **Till settings**: its own built-in printer on a Sunmi, or one of the receipt printers you add here.
+- **Kitchen and bar tickets** print when an order is sent. Kitchen lines go to the kitchen printers and drinks to the bar printers, as each menu category's station decides. A void prints a VOID ticket.
+- **With an in-store hub**, the hub prints the tickets and receipts for the tablets linked to it. Each tablet chooses its receipt printer with the printer button at the top of the till.
+
+A browser till that trades through the cloud alone can't reach the printers on your network. Use the kitchen display there instead of kitchen tickets.
+
+### Add a printer
+
+<Steps>
+  <Step title="Give the printer a fixed address">
+    Connect the printer to your network by cable or Wi-Fi. Give it a fixed address, such as 192.168.1.50, on the printer or by reserving it on your router. The printer's self-test page shows its address.
+  </Step>
+  <Step title="Add it to the site">
+    On **Printers**, find the site and go to **Add a printer**. Give it a **Name**, such as "Kitchen", "Bar" or "Front counter", and type its **Address on your network**. The **Port** is usually 9100.
+  </Step>
+  <Step title="Choose the paper and what it prints">
+    Choose 80 mm or 58 mm **Paper**. Under **Prints**, tick **Receipts and bills**, **Kitchen tickets**, **Bar tickets** or more than one. A cash drawer plugged into a receipt printer opens through it.
+  </Step>
+  <Step title="Save">
+    Choose **Add printer**.
+  </Step>
+</Steps>
+
+To change a printer, edit it on the site's list. **Remove** takes it away.
+
+### Tickets that didn't print
+
+On a site with an in-store hub, the **Printers** page also lists **Tickets not printed yet**, for example when a printer was out of paper. Choose **Print now** to try again, or drop a ticket you no longer need.
+
+## The offline in-store hub
+
+An in-store hub runs Waitron on a small computer in the venue, so browser tills, the kitchen display and payments keep working without internet. The hub takes the menu, staff and tables from the cloud, and sends orders, payments, shifts and stock back whenever it is online. A site with a hub trades on the hub only.
+
+The hub needs the in-store hub in your plan, and only the owner can link one. On **Sites & devices**, under **Offline in-store hub**, you make a hub token for the site. The token shows once: copy it then. Making a new token stops the old one working.
+
+{/* TODO (ArgoX): Who installs the in-store hub, on what hardware, and how the owner hands over the hub token. */}
+
+To move a site back to the cloud, choose **Unlink the hub at** the site. The hub stops trading and syncing, and you link the tills to the cloud again. Sales the hub hasn't uploaded stay on it, so unlink only when its **Last upload** in the **Sites** table is after the last sale made on it.

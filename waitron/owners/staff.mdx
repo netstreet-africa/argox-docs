@@ -1,0 +1,86 @@
+---
+title: "Add and manage your staff"
+sidebarTitle: "Staff"
+description: "Add staff to Waitron with a role, staff ID and PIN, give managers back office access, assign staff cards, reset PINs and deactivate people who have left."
+icon: "users"
+keywords: ["Waitron", "staff", "roles", "PIN", "staff ID", "staff card", "manager", "cashier", "waiter", "washer", "deactivate"]
+---
+
+Everyone who works a till, the kitchen display or the wash bays needs a place on the **Staff** page. Each person gets a role, which decides what they can do, and a staff ID and PIN to sign in at the till. This page shows you how to add people, give a manager access to the back office, assign staff cards, and deactivate someone who has left.
+
+## The staff list
+
+The **Staff** page lists everyone in your business with their staff ID, name, role and site. It also shows the hours each person worked and what they sold over the last 7 days. A green **on shift** badge shows who is working now, and a **card** badge shows who has a staff card.
+
+## Roles
+
+Choose the role that fits the work. The till only shows each person the buttons their role allows.
+
+| Role | For | Notes |
+| --- | --- | --- |
+| **Waiter** | Taking orders and payments | Named for your kind of business: **Waiter** at a restaurant or bar, **Stylist** at a salon, **Attendant** at a car wash and **Sales assistant** at a shop. |
+| **Cashier** | The till and the cash drawer | Opens shifts, refunds, exchanges, makes drops and cashes up. |
+| **Kitchen** | The kitchen display | Shown when the Kitchen display module is on. |
+| **Washer** | Washing cars | Shown when the Car wash module is on. A washer has no till or back office access. They use their PIN or card to tap onto the cars they wash and to sign for their payout. |
+| **Manager** | Running the business | Only the owner can add a manager. |
+
+For the full list of who can do what, see [Who can do what →](/waitron/owners/overview#who-can-do-what).
+
+## Add a staff member
+
+<Steps>
+  <Step title="Open the form">
+    On the **Staff** page, go to **Add staff member**.
+  </Step>
+  <Step title="Name and role">
+    Type the person's **Name** and choose their **Role**.
+  </Step>
+  <Step title="Choose a site">
+    Choose the **Site** they work at, or **All sites**. Staff who belong to one site can sign in only at that site's tills. Managers and owners can sign in at any site.
+  </Step>
+  <Step title="Staff ID and PIN">
+    Leave **Staff ID** empty to use the next free number, or type a number from 1 to 9999. Then type a **POS PIN** of 4 to 6 digits.
+  </Step>
+  <Step title="Save">
+    Choose **Add**. Give the person their staff ID and PIN in private.
+  </Step>
+</Steps>
+
+Each PIN must be different from everyone else's in your business, so Waitron refuses a PIN that is already in use. We suggest 6-digit PINs: they are harder to guess.
+
+On the till, staff type their staff ID, press Enter, then type their PIN. Where a site is set to sign in with the PIN alone, they skip the staff ID. See [Till settings →](/waitron/owners/sites-and-tills#till-settings).
+
+## Give a manager back office access
+
+A manager can sign in to the back office with an email address and password. Without them, a manager works only on the till.
+
+When you add a manager, fill in **Email** and **Password** under "Managers can optionally get back-office access". The password needs at least 10 characters. Use an email address that has no Waitron login at another business: Waitron refuses one that does.
+
+## Change a staff ID, PIN or card
+
+Choose **More** next to a person to:
+
+- **Change staff ID**: type the new number.
+- **Reset PIN**: type a new PIN of 4 to 6 digits.
+- **Assign card** or **Replace card**: click the field, then swipe or tap the card on the reader. Submit the field empty to remove the card.
+- **Ping**: send a short message to the till the person is signed in to, such as "Table 4 wants the bill". This shows for active staff who belong to one site.
+
+Managers can change their own PIN and card. Only the owner can change another manager's or the owner's staff ID, PIN or card.
+
+### Staff cards
+
+A staff card signs a person in without typing. Waitron works with readers that type what they read, as a keyboard does: 125 kHz or NFC key fobs, magstripe cards and barcode badges. These need no driver.
+
+{/* TODO (ArgoX): Recommended card readers and where to buy them are not documented. */}
+
+## When someone leaves
+
+Choose **Deactivate** next to the person. They can no longer sign in, and a manager who was signed in to the back office is signed out. Their name stays on the sales, shifts and cash-ups they took part in. **Reactivate** brings them back with the same staff ID.
+
+Nobody can deactivate themselves, and the owner can't be deactivated. Only the owner can deactivate or reactivate a manager.
+
+Your plan sets how many active staff you can have, the owner included. The **Add staff member** card shows how many you use. When you reach the limit, deactivate someone who has left before you add or reactivate someone else. See [Plan limits →](/waitron/owners/overview#plan-limits).
+
+## Your own PIN
+
+As the owner, you need a PIN to use the till too. If ArgoX created your account, you don't have one yet: choose **More** next to your name and **Reset PIN**.
