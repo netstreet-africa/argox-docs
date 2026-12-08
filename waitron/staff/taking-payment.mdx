@@ -1,0 +1,127 @@
+---
+title: "Taking payment"
+description: "Take cash, card and other payments on the Waitron till, split a bill, add a tip, and use customers, loyalty rewards, prepaid cards and accounts."
+icon: "credit-card"
+keywords: ["Waitron", "till", "pay", "payment", "cash", "card", "split bill", "tip", "change", "loyalty", "prepaid", "on account", "receipt", "tax invoice"]
+---
+
+When the customer is ready to pay, you take the payment from the order on the till. One order can be paid in parts and in different ways, such as part in cash and part by card. This page covers each way to pay, and how customers, loyalty rewards, prepaid cards and accounts fit in.
+
+<Note>
+  The till takes payments only while a shift is open. If you see "No shift open. Payments are disabled until one is opened.", ask a cashier or manager to open one. See [Shifts and cash →](/waitron/staff/shifts-and-cash).
+</Note>
+
+## Take a payment
+
+<Steps>
+  <Step title="Open the order and tap Pay">
+    The **Pay** dialog opens with the balance still to pay at the top.
+  </Step>
+  <Step title="Check the amount">
+    **Amount (R)** starts at the full balance. Change it to take part of the bill, for example when two people pay separately.
+  </Step>
+  <Step title="Add a tip">
+    If the customer adds a tip, type it in **Tip (R)**.
+  </Step>
+  <Step title="Choose how they pay">
+    Tap **Cash**, **Card**, **Other** or one of your business's own payment types.
+  </Step>
+  <Step title="Give any change">
+    For cash, the till shows "Change due" and the amount to give back. With no change to give, it says "Paid in full". The dialog closes once the bill is paid.
+  </Step>
+</Steps>
+
+Where your till locks after each sale, the **Change due** dialog shows the change in large numbers. Give the change, then tap **Done** and the till locks.
+
+If only part of the bill is paid, the till says "Part payment recorded". The **Pay** dialog stays open with the new balance, so you can take the next payment.
+
+If you tap a payment button twice by mistake, the till records the payment once and says "That payment was already recorded".
+
+## Split the bill
+
+Under **Split evenly**, tap the number of people paying, from 1 to 6. The till shows what each one pays and sets the amount. Take each person's payment in turn.
+
+## Card payments
+
+The till records the card payment. The customer pays on your business's card machine.
+
+{/* TODO (ArgoX): Confirm how staff use the card machine with the till. The till records card payments; it doesn't connect to a card machine. Name the card machines businesses use, if any. */}
+
+Your business may ask for the card machine's approval code or slip number. Then the till shows **Approval code or slip number** when you tap **Card**. Type it and tap **Pay by Card**. Some payment types ask for their own reference the same way.
+
+After a payment with the **Card** button, the till may ask for a **Photo of slip**. Take a photo of the card machine's slip with the till's camera, or tap **Skip**. The photo is kept with the payment, and only owners and managers can see it later. Tills on an in-store hub don't ask.
+
+## Customers and loyalty
+
+Put a customer on the order to give them loyalty stamps or points, or to use their rewards.
+
+<Steps>
+  <Step title="Tap + Customer">
+    The customer dialog opens.
+  </Step>
+  <Step title="Find the customer">
+    Type their mobile number or scan their loyalty card, then tap **Find**.
+  </Step>
+  <Step title="Add them to the sale">
+    Tap **Add to sale**. Their name shows on the order. A **Reward due** badge means they have a reward to use.
+  </Step>
+</Steps>
+
+To add a new customer, type their name. Tick the boxes only if they agree:
+
+- **They agree to messages about their visits and rewards**
+- **They agree to offers and news**
+
+Then tap **Add and put on sale**.
+
+With a customer on the sale, the dialog shows their loyalty cards and how far along each one is, for example "7 of 10 · 3 to go". To use a reward, tap **Use reward** and choose the item it pays for. To pay with points, tap **Use points**. Tap **take off** to remove a reward, or **Take off sale** to remove the customer.
+
+You see the customer's name and the last digits of their number only.
+
+## Prepaid cards and memberships
+
+If your business sells prepaid cards or memberships, **Prepaid** appears in the **Pay** dialog. It lists the cards and memberships of the customer on the sale. Without a customer, find them by their number, loyalty card or prepaid card.
+
+To sell a prepaid card or membership, put the customer on the sale first, then add the card to the order like any other item and take payment. The till refuses the sale without a customer, because the card is kept on their number. A card sold on a car wash job belongs to that car and pays for that car only.
+
+A washes card or membership pays for the services it covers. A rand balance pays up to what is left on it. Expired cards and lapsed, paused or cancelled memberships don't pay.
+
+## On account
+
+Businesses that let customers pay later, such as fleets or dealerships, use **On account**.
+
+<Steps>
+  <Step title="Tap On account in the Pay dialog">
+    Find the account by its name or code. The till shows whether it is **On hold** and how much is available.
+  </Step>
+  <Step title="Fill in the details">
+    Add **Their order number** and the other details the account needs, such as the vehicle registration, stock number or driver.
+  </Step>
+  <Step title="Charge it">
+    Tap **Charge** and the amount.
+  </Step>
+</Steps>
+
+If the account is on hold, or the sale takes it over its limit, a manager can allow the charge.
+
+At a car wash, a car linked to an account shows **On account** with the account's name.
+
+## When the customer is owed money
+
+When returned empties are worth more than the sale, the total goes below zero. The button reads **Pay out** instead of **Pay**, and the till pays the customer in cash from the drawer. When a reward or empties cover the whole sale, tap **Settle**. See [Refunds, exchanges and empties →](/waitron/staff/refunds-and-empties).
+
+## Bills and receipts
+
+Tills that work in the cloud don't print. Printing needs a till on an in-store hub, or the Android till. On a till on an in-store hub, choose the receipt printer with the printer button in the till's header. The till remembers your choice. If your site has only one receipt printer, the till uses it.
+
+On a till with a receipt printer:
+
+- **Print bill** prints the bill for the table before they pay.
+- The receipt prints after a payment in full. This is the original and prints once.
+- A cash payment opens the cash drawer plugged into the printer.
+
+When your business is registered for VAT, the receipt is an abridged tax invoice. A customer who needs a full tax invoice, for example for a sale over R 5 000, asks an owner or manager: they make it in the back office.
+
+To print a receipt again, use **Receipts**. A copy always says COPY. See [Refunds, exchanges and empties →](/waitron/staff/refunds-and-empties).
+
+{/* TODO (ArgoX): Confirm which receipt printers and cash drawers ArgoX supports or supplies, if any, so staff know what to expect. */}

@@ -1,0 +1,172 @@
+---
+title: "Using the Waitron till"
+sidebarTitle: "Overview"
+description: "Sign in at the Waitron till, find your way around the lock screen and the till, and see what your role lets you do on your first shift."
+icon: "cash-register"
+keywords: ["Waitron", "till", "sign in", "PIN", "staff ID", "lock screen", "quick actions", "roles", "waiter", "cashier", "manager"]
+---
+
+This guide is for the people who use the Waitron till every day: waiters, cashiers, managers on the floor, kitchen staff and washers at a car wash. Start here on your first shift. This page shows you how to sign in, what the screens show and what your role lets you do. Each of the other pages covers one task.
+
+## Who does what
+
+Waitron gives each person a role. The till shows you only the buttons your role can use, and it refuses anything your role may not do.
+
+| Role | What you do |
+| --- | --- |
+| Waiter | Sign in, take orders, send them to the kitchen and take payments while a shift is open. You don't open shifts, use the cash drawer, cash up, refund, exchange or pay out cash. Where each cashier has their own drawer, a cashier takes the payments. |
+| Cashier | Everything a waiter does. You also open a shift (or your own drawer), make cash drops, take X-reads, cash up, refund, exchange and pay out washers. |
+| Manager | Everything a cashier does. You also approve the things the till asks a manager for, such as voids, discounts, refunds and paid-outs. You see and cash up every open drawer, and open other waiters' tables where your site asks for a manager. On an Android till you open **Till settings**. |
+| Owner | On the till, the same as a manager. |
+| Kitchen | You work the [kitchen display](/waitron/staff/kitchen-display), which needs no sign-in. |
+| Washer | You don't sign in at the till. At a [car wash](/waitron/staff/car-wash) you tap your PIN or card onto the cars you wash, and sign for your payout the same way. |
+
+When a manager signs in, the till doesn't ask for approval: their own sign-in is the approval. When anyone else does something that needs a manager, the till shows **Manager approval: enter PIN or swipe card**, and a manager types their PIN or taps their card.
+
+{/* TODO (ArgoX): Confirm whether kitchen staff clock in or sign in anywhere. Their role can't sign in at the till, and the kitchen display has no sign-in. */}
+
+## Before your first shift
+
+Ask your manager for:
+
+- **Your staff ID.** A number from 1 to 9999. Owners and managers see it on the staff list in the back office.
+- **Your PIN.** 4 to 6 digits. Keep it to yourself: the till records your name against everything you do.
+- **Your staff card**, if your business uses them. A card signs you in without typing.
+
+{/* TODO (ArgoX): Who staff should ask, and what happens, when they forget their PIN or staff ID. Owners and managers manage staff in the back office; the reset steps aren't documented yet. */}
+
+## The lock screen
+
+When nobody is signed in, the till shows its lock screen.
+
+<Frame caption="The lock screen at a car wash">
+  <img src="/images/products/waitron/sign-in.webp" alt="The Waitron lock screen, with the business's picture and name on the left, a sign-in keypad on the right and a row of quick actions along the bottom" />
+</Frame>
+
+- **Along the top:** the till's name and site, how the till is connected, a sun or moon button to switch this till between light and dark, and the time and date.
+- **On the left:** your business's picture, "Welcome to" and its name, and its contact details.
+- **On the right:** the **Sign in** card with a keypad.
+- **Along the bottom:** the **Quick actions** row, then a status bar with the business day, whether the till has a receipt printer, and the version.
+
+How the till is connected depends on the kind of till:
+
+| You see | It means |
+| --- | --- |
+| **Online** | A till that works in the cloud is connected. |
+| **Synced 12:04** | A till on your in-store hub last sent its sales to the cloud at 12:04. |
+| **Cloud not reached: sales are kept here** | The in-store hub can't reach the cloud. Keep selling: the hub keeps the sales and sends them later. |
+| **Not synced yet** | The in-store hub hasn't reached the cloud yet. |
+
+The Android till shows its own sync badge. See [Android till →](/waitron/staff/android-till).
+
+## Sign in
+
+Your site signs in with a staff ID and PIN, or with a PIN only. The hint above the keypad tells you which.
+
+<Steps>
+  <Step title="Type your staff ID">
+    Type your staff ID on the keypad and press **Enter**. The hint reads "Type your staff ID and press Enter, or tap your staff card". Skip this step if your site signs in with a PIN only.
+  </Step>
+  <Step title="Type your PIN">
+    The hint changes to "Now your PIN, then Enter". Type your PIN and press **Enter**.
+  </Step>
+  <Step title="Start working">
+    The till opens on the floor, the car queue or a new sale, depending on how your site works.
+  </Step>
+</Steps>
+
+You can also tap your staff card on the reader at any step, and the till signs you in by itself. On a till with a keyboard, the number keys, **Enter**, **Backspace** and **Escape** work too. **Clear** empties what you typed.
+
+If the till says "Wrong staff ID or PIN", check your staff ID and try again. After several wrong tries the till stops taking PINs for a while.
+
+## Quick actions
+
+The tiles under the keypad take you straight to a task. Tap one, then sign in: the till opens on that task for you. While a tile is waiting, the card says "Sign in to open" and the tile's name. Tap the chip to cancel it. On a phone the tiles sit behind **More**.
+
+| Tile | What it opens |
+| --- | --- |
+| **Open tables**, **Car queue** or **Open orders** | The floor, the car wash's queue, or a counter's open sales. The name follows how your site works. |
+| **Print last bill** | Prints a copy of this till's latest receipt. Only on a till with a receipt printer. |
+| **Receipts** | The latest paid sales, to print one again or refund it. |
+| **Bookings** | Today's bookings at a car wash, or your day's appointments. See [Bookings at the till →](/waitron/staff/bookings). |
+| **Cash up / X reading** | The drawer, to take an X-read or cash up. Owners and managers only. |
+| **Cash payout** | The drawer, ready to record a paid-out. Cashiers and managers. |
+| **Clock in/out** | Clocks you in, or out if you are clocked in. |
+| **Manager menu** | A list of things a manager does on the till. Owners and managers only. |
+| **Till settings** | The Android till's settings. Owners and managers only. |
+
+A tile with a padlock signs in owners and managers only. If anyone else signs in through it, the till says "That isn't a manager's staff ID and PIN".
+
+You only see the tiles your till has. For example, **Bookings** appears only when your business takes bookings.
+
+## Find your way around
+
+On a tablet, the till has a sidebar on the left:
+
+- **Floor** at a restaurant, or **Queue** at a car wash. A counter till has neither.
+- The order you are on, such as **Order #1060**, or **New sale**.
+- **Clock in** or **Clock out**.
+- **Count stock**, while a stock count is open.
+- **Drawer** and **Cash-up**, while a shift is open. Not for waiters.
+- **Drawers**, for managers where each till or each cashier has its own drawer.
+- **Dark** or **Light**, to switch this till's look.
+- **Lock**, in orange, at the bottom.
+
+The header shows the site's name and your name and role. Tap your name for **Look on this till**, where you choose **Light**, **Dark** or **Automatic**.
+
+On a phone or a narrow screen, you see one pane at a time. Switch between them with the **Menu** and **Bill** tabs at the bottom. **Send** and **Pay** sit at the bottom of the bill. The sidebar's buttons move into the menu under your name.
+
+## Lock the till
+
+Tap **Lock** when you step away, so nobody works under your name. The till goes back to the lock screen.
+
+Your manager can also set a shared till to lock by itself:
+
+- after each **Send**, and after each payment that settles an order
+- after 30, 60 or 120 seconds without a touch
+
+A till at tables locks after each send and after 60 seconds untouched, unless your manager changes it. A counter till doesn't lock by itself unless your manager switches it on.
+
+The till never locks in the middle of a task, such as a payment, a refund, an exchange, a drawer task, a cash-up or a manager's approval. When there is change to give, the **Change due** dialog stays up until you tap **Done**, then the till locks.
+
+## Kinds of till
+
+Your business runs one or more of these. They work the same way, with a few differences this guide points out.
+
+- **A till in a browser, working in the cloud.** It needs an internet connection.
+- **A till in a browser, working through an in-store hub.** The hub keeps trading when the internet is down.
+- **The Android till app.** It works offline and syncs when it can. See [Android till →](/waitron/staff/android-till).
+
+A manager links each till to its site. See [Tills, kitchen screens and printers →](/waitron/owners/devices-and-printers).
+
+## In this guide
+
+<Columns cols={2}>
+  <Card title="Taking orders" icon="utensils" href="/waitron/staff/taking-orders">
+    Open a table, add items, check ages, send to the kitchen and move tables.
+  </Card>
+  <Card title="Taking payment" icon="credit-card" href="/waitron/staff/taking-payment">
+    Take cash and card, split a bill, add tips, customers, prepaid and accounts.
+  </Card>
+  <Card title="Shifts and cash" icon="money-bill" href="/waitron/staff/shifts-and-cash">
+    Open a shift, clock in, make cash drops and paid-outs, and cash up.
+  </Card>
+  <Card title="Refunds, exchanges and empties" icon="rotate-left" href="/waitron/staff/refunds-and-empties">
+    Refund a sale, exchange goods and take back empties.
+  </Card>
+  <Card title="Kitchen display" icon="fire-burner" href="/waitron/staff/kitchen-display">
+    Read tickets, bump orders and recall them.
+  </Card>
+  <Card title="Counting stock" icon="boxes-stacked" href="/waitron/staff/counting-stock">
+    Scan, weigh and count stock during a stock take.
+  </Card>
+  <Card title="Car wash" icon="car" href="/waitron/staff/car-wash">
+    Check cars in, inspect them, run the bays, hand cars over and pay washers.
+  </Card>
+  <Card title="Bookings at the till" icon="calendar" href="/waitron/staff/bookings">
+    Check in booked cars and work through your day's appointments.
+  </Card>
+  <Card title="Android till" icon="mobile-screen" href="/waitron/staff/android-till">
+    Work offline, read the sync badge and use Till settings.
+  </Card>
+</Columns>

@@ -1,0 +1,136 @@
+---
+title: "Shifts, cash and cash-up"
+sidebarTitle: "Shifts and cash"
+description: "Clock in, open a shift with a float, make cash drops and paid-outs, take an X-read, and cash up the drawer with a Z-report on the Waitron till."
+icon: "money-bill"
+keywords: ["Waitron", "till", "shift", "float", "clock in", "cash drawer", "cash drop", "paid-out", "X-read", "cash-up", "Z-report", "variance"]
+---
+
+A shift is the time a cash drawer is open. It starts with a float, takes in the day's payments and ends with a cash-up, when you count the drawer and the till prints a Z-report. The till takes payments only while a shift is open. This page covers clocking in, the drawer and cash-up.
+
+Waiters don't open shifts or work the drawer. Cashiers, managers and owners do.
+
+## Clock in and out
+
+Tap **Clock in** in the sidebar when you start work, and **Clock out** when you finish. The till confirms with your name, for example "Thandi clocked in". On a phone, **Clock in** is in the menu under your name.
+
+You can also clock in from the lock screen: tap **Clock in/out** and sign in.
+
+## How your site's drawers work
+
+Your manager chooses how the drawers work at your site:
+
+| Setting | How it works |
+| --- | --- |
+| **Shared** | The site's tills share one drawer, with one shift open at a time. This is the usual setting. |
+| **Per till** | Each till has its own drawer and its own cash-up. |
+| **Per cashier** | Each cashier opens their own drawer with their own float. Payments, refunds, drops and paid-outs go into the drawer of the person signed in. |
+
+With a drawer per cashier, you take no payments, cash or card, until you open your own drawer. Waiters don't open drawers there, so a cashier takes their tables' payments. The till tells waiters: "Each cashier takes payments into their own drawer here: ask a cashier or manager to take payments."
+
+## Open a shift
+
+When no shift is open, a banner on the till says payments are disabled.
+
+<Steps>
+  <Step title="Tap the button on the banner">
+    It reads **Open shift**, **Open drawer** or **Open my drawer**, depending on how your site's drawers work.
+  </Step>
+  <Step title="Enter the float">
+    The till asks for the **Opening cash float (R)**. It suggests R 500. Count the cash in the drawer and type what is there.
+  </Step>
+  <Step title="Start taking payments">
+    The banner goes away and **Pay** works.
+  </Step>
+</Steps>
+
+## Take cash out of the drawer
+
+Tap **Drawer** in the sidebar. The **Cash drawer** dialog lets you take cash out, or see what the drawer should hold, without closing the shift.
+
+### Cash drop
+
+A cash drop moves cash from the drawer to the safe, so the drawer doesn't hold too much.
+
+<Steps>
+  <Step title="Tap Cash drop">
+    The dialog reads "Cash taken from the drawer to the safe."
+  </Step>
+  <Step title="Enter the amount">
+    Type the **Amount (R)** and, if you like, a **Note (optional)**.
+  </Step>
+  <Step title="Record it">
+    Tap **Record drop**. The till confirms the drop and tells you what the drawer should now hold.
+  </Step>
+</Steps>
+
+### Paid-out
+
+A paid-out is cash paid from the drawer for a purchase, such as ice or bread from the shop next door.
+
+<Steps>
+  <Step title="Tap Paid-out">
+    You can also start from the lock screen: tap **Cash payout** and sign in.
+  </Step>
+  <Step title="Enter the amount and what it paid for">
+    Type the **Amount (R)** and **What it paid for**. Both are needed.
+  </Step>
+  <Step title="Get a manager's approval">
+    Tap **Record paid-out**. A manager approves it with their PIN or card. A manager who is signed in doesn't need to.
+  </Step>
+</Steps>
+
+You can't take out more than the drawer should hold. The till refuses and tells you what the drawer should hold.
+
+If the till has a cash drawer plugged into its receipt printer, the drawer opens for each drop and paid-out.
+
+## Check the drawer with an X-read
+
+An X-read shows what the drawer has taken and what it should hold, while the shift stays open. Use it to check the drawer during the day.
+
+Tap **Drawer**, then **X-read**. The report's title says "X-read · the shift stays open". On a till with a receipt printer, tap **Print** to print it. Tap **Close** when you are done.
+
+## Cash up
+
+At the end of the shift, you count the drawer and close the shift.
+
+<Steps>
+  <Step title="Settle open bills">
+    Take payment for any order that is part paid. The till won't cash up while one is open, and says how many there are.
+  </Step>
+  <Step title="Tap Cash-up">
+    In the sidebar, tap **Cash-up**. You can also tap **Cash up / X reading** on the lock screen, which signs in owners and managers only.
+  </Step>
+  <Step title="Count the drawer">
+    Count all the cash in the drawer, including the float, and type the total.
+  </Step>
+  <Step title="Close the shift">
+    Tap **Close shift**. The till shows the Z-report, with the expected cash, what you counted and the difference.
+  </Step>
+</Steps>
+
+On a till with a receipt printer, the Z-report prints by itself at cash-up, unless your site switched that off. A Z-report printed again says COPY.
+
+You can cash up your own drawer, or the shared one. Only a manager can cash up someone else's drawer.
+
+### What the Z-report shows
+
+The Z-report is numbered, for example **Z 12**, and names the cashier, the till and the business day. It lists:
+
+- the takings by payment type, the refunds and the total takings
+- the tips, and the cash tips still in the drawer
+- the opening float and the cash taken
+- the cash drops, paid-outs and cash refunds
+- the **Expected cash**, the cash **Counted**, and the **Variance** between them
+
+The expected cash is the float, plus the cash taken and the cash tips, less the drops, paid-outs and cash refunds. A variance means the count and the expected cash don't agree. Tell your manager.
+
+## Drawers for managers
+
+Where each till or each cashier has its own drawer, managers see **Drawers** in the sidebar. It lists every open drawer at the site, with its float and who opened it. Tap **X-read** to check one, or **Cash up** to close it.
+
+## Tips
+
+Tips taken with a payment are on the Z-report. A cash tip stays in the drawer until it is paid to the staff it is for. At a car wash, washers' cash tips are paid with their payout. See [Car wash →](/waitron/staff/car-wash).
+
+{/* TODO (ArgoX): How tips are shared out at restaurants, if the business has a rule for it. The till records tips per payment and keeps cash tips in the drawer. */}

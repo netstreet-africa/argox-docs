@@ -1,0 +1,168 @@
+---
+title: "Taking orders"
+description: "Open a table or a counter sale on the Waitron till, add items and extras, check ages, send the order to the kitchen, and move or hand over tables."
+icon: "utensils"
+keywords: ["Waitron", "till", "order", "table", "floor", "counter", "takeaway", "send", "modifiers", "age check", "barcode", "void", "discount", "move table"]
+---
+
+Every sale on the Waitron till is an order. At a restaurant you open an order from a table on the floor. At a counter, such as a shop or a bottle store, the till is always on a sale. This page covers both, from the first item to sending the order to the kitchen.
+
+<Tabs>
+  <Tab title="Light">
+    <Frame caption="An open order at table D3">
+      <img src="/images/products/waitron/till-restaurant.webp" alt="The Waitron till, with a photo menu on the left and the open order for table D3 on the right, above the send and pay buttons" />
+    </Frame>
+  </Tab>
+  <Tab title="Dark">
+    <Frame caption="The same till in dark mode">
+      <img src="/images/products/waitron/till-restaurant-dark.webp" alt="The Waitron till in dark mode, with a photo menu on the left and the open order on the right" />
+    </Frame>
+  </Tab>
+</Tabs>
+
+## The floor
+
+At a restaurant, the till opens on the **Floor**. Each table is a card:
+
+- A free table shows its name and number of seats.
+- An open table shows its total and its waiter.
+- A **Food ready** badge means the kitchen has finished something on it.
+
+The legend above the tables shows the colours for **Free**, **Open** and **Food ready**, and how many tables are open. Switch between **All** tables and **Mine**. The till remembers your choice on that device. On a phone, your own tables come first.
+
+Above the tables you may also see:
+
+- **Receipts**, to find a paid sale. See [Refunds, exchanges and empties →](/waitron/staff/refunds-and-empties).
+- **Empties**, to take back bottles with a deposit.
+- **Price check**, to look up a price without selling anything.
+- **+ Takeaway / counter**, to start an order that isn't for a table.
+- **Type a barcode**, with **Add**, for an item whose barcode won't scan.
+
+Takeaway orders that are still open are listed under **Open takeaway orders**.
+
+## Open an order
+
+<Steps>
+  <Step title="Choose the table">
+    Tap a free table on the floor. The till opens a new order for it, with the number of guests set to the table's seats. For a takeaway, tap **+ Takeaway / counter** instead.
+  </Step>
+  <Step title="Add items">
+    The menu is on the left, with its categories as tabs along the top. Tap an item's card to add it to the order.
+  </Step>
+  <Step title="Choose any extras">
+    If the item has options, a dialog opens. Groups marked **(required)** need a choice. Groups marked **(optional)** don't. Each choice shows what it adds to the price. Tap **Add**.
+  </Step>
+  <Step title="Send it">
+    Tap **Send**. The till says "Sent to kitchen" and the kitchen sees the order.
+  </Step>
+</Steps>
+
+To get back to the floor, tap **← Floor**. The order stays open on its table.
+
+Each menu card shows the item's photo or icon, its name and its price. An item on clearance shows its lower price, with the old price struck through. The till charges the clearance price. An **18+** badge marks an item for over-18s only.
+
+## Counter sales
+
+At a counter, the till is always on a sale. When a sale is paid, the next one starts. To serve someone else first:
+
+1. Tap **Park sale**. The sale is kept and a new one starts.
+2. To carry on with a parked sale, tap **Open sales**. The button shows how many are waiting.
+3. Tap the sale you want.
+
+**Open sales** also lists sales open on the site's other tills.
+
+## Scan a barcode
+
+Scan an item's barcode anywhere on the till. The till adds the item to the order you are on. On the floor, it starts a new counter order with the item.
+
+If the till says "No item with barcode", the item isn't on the menu with that barcode. Type it into **Type a barcode** to check you scanned the right one, or ask your manager to add it.
+
+### Price check
+
+Tap **Price check** when a customer asks what something costs. Scan the item or type its barcode, then tap **Check**. The till shows the name, price, barcode and the pack sizes it is sold in. Nothing is added to an order.
+
+## Check the customer's age
+
+The first time you add an **18+** item to an order, the till asks **Age check: 18+**. Ask for ID if the customer looks under 25.
+
+- Tap **Yes, 18 or older** to add the item. You confirm this once for the whole order, and the till records your name.
+- Tap **No: don't sell it** to leave the item off.
+
+Outside the hours your business may sell alcohol, the till refuses 18+ items and tells you when sales open again, for example "Sales open again today at 09:00". Nobody can override this, not even a manager.
+
+## Change the order
+
+Each line on the order shows the quantity, the item, the price, any extras and a status:
+
+| Status | It means |
+| --- | --- |
+| pending | Added, but not sent to the kitchen yet. |
+| sent | The kitchen has it. |
+| ready | The kitchen has finished it. |
+| served | It has gone to the table. |
+| void | It was taken off after it was sent. |
+
+Each line also shows who added it.
+
+**Before you send**, change a line freely. Use **−** and **+** to change the quantity, or tap **remove**.
+
+**After you send**, the item may already be made, so taking it off is a void:
+
+<Steps>
+  <Step title="Tap void on the line">
+    The till asks for a **Void reason**. Type it.
+  </Step>
+  <Step title="Say whether it was made">
+    The till asks "Was the item already made (count as wastage)?". Answer honestly, so your stock and wastage stay right.
+  </Step>
+  <Step title="Get a manager's approval">
+    A manager types their PIN or taps their card. A manager who is signed in doesn't need to.
+  </Step>
+</Steps>
+
+To void the whole order, tap **Void order** and give a reason. It needs a manager too. You can't void an order once part of it is paid.
+
+### Give a discount
+
+Tap **Discount**, type the percentage, for example 10, then a reason. A manager approves it. The discount and its reason show above the total.
+
+### Mark food served
+
+When the kitchen marks items ready, **Mark served** appears in place of **Void order**. Tap it once the food is on the table.
+
+## When food is ready
+
+When the kitchen finishes an order, the waiter whose table it is hears a sound and sees a green message, such as "T4 ready" or "Everything is ready to serve". The phone or tablet vibrates where it can. The table's card on the floor shows **Food ready**.
+
+The Android till doesn't show these alerts. See [Android till →](/waitron/staff/android-till).
+
+## Move a table or hand it over
+
+Tap **Move** on the order. Choose:
+
+- **To a free table**, when the guests change tables.
+- **To another waiter**, for example at the end of your shift.
+
+You can do both at once. Tap **Move**. The till confirms with a message such as "Moved from T4 to T7" or "Handed from Thandi to Sipho". The order's history keeps every move.
+
+## Other waiters' tables
+
+Anyone can look at any order, print its bill, mark it served and take payment for it. Whether you can change another waiter's order depends on your site's setting:
+
+- **Anyone may change it.** Carry on as if it were yours.
+- **A manager opens it for you.** The till shows "This order is Thandi's. A manager's PIN or card opens it for you." Tap **Ask a manager**. Once a manager approves, the order stays open for you until the till locks.
+- **Only its waiter or a manager.** The till shows "This order is Thandi's. Only Thandi or a manager can change it."
+
+Changing an order means adding or removing items, sending, voiding, discounting, moving it, or putting a customer or reward on it. Managers can always change any order. An order a guest placed from their table has no waiter, so anyone can change it.
+
+## Customers and loyalty
+
+To put a customer on the order, tap **+ Customer**. See [Taking payment →](/waitron/staff/taking-payment) for customers, loyalty rewards and prepaid cards.
+
+## On a phone
+
+On a phone you see the menu or the bill, one at a time. Tap **Menu** or **Bill** at the bottom to switch. The **Bill** tab shows how many items are on the order and its total.
+
+<Frame caption="An open bill on a phone">
+  <img src="/images/products/waitron/phone-bill.webp" alt="An open bill on a phone, with four items, the VAT and the total" />
+</Frame>
