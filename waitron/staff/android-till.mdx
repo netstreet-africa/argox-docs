@@ -1,0 +1,118 @@
+---
+title: "Using the Android till"
+sidebarTitle: "Android till"
+description: "Work on the Waitron Till app for Android: keep trading offline, read the sync badge, print receipts and tickets, and fix the common problems."
+icon: "mobile-screen"
+keywords: ["Waitron", "Android till", "Waitron Till", "offline", "sync", "Sunmi", "printer", "till settings", "kitchen tickets", "update"]
+---
+
+Waitron Till is the Waitron till as an app for Android tablets and all-in-one till units. It looks and works like the till in a browser, but it keeps its own copy of the menu, staff and sales on the device. When the internet goes down, it keeps trading and uploads the sales when the connection comes back. This page covers what is different on the app.
+
+Everything else in this guide applies to the app too. Sign in, take orders and take payments in the same way. See [Using the Waitron till →](/waitron/staff/overview).
+
+## The sync badge
+
+The badge in the till's header shows how the till is talking to the cloud:
+
+| Badge | It means |
+| --- | --- |
+| **Synced 12:04** | The till last synced at 12:04. All is well. |
+| **Syncing…** | The till is sending or fetching now. |
+| **Offline · 5 waiting** | No internet. The till is trading and has 5 records waiting to upload. |
+| **Sync problem** | The till couldn't sync. Check the internet connection. |
+| **Not synced yet** | The till hasn't synced since it was set up. |
+| **Update available** | A newer version of the app is ready. Tell your manager. |
+
+If the badge also shows records refused, the cloud didn't accept something the till sent. Tell your manager: they see the reason in **Till settings**.
+
+Tap the badge to sync now. Sales upload within seconds of a payment while the till is online. Menu, price and staff changes from the back office reach the till within about a minute.
+
+## What works offline
+
+With no internet, you can still:
+
+- sign in with your PIN or staff card
+- open orders on tables or takeaway, with extras and notes
+- scan barcodes and check prices
+- sell at a counter, with the age check and licensed hours
+- give discounts and void items, with a manager's approval
+- take cash, card and other payments, split bills, give change and take tips
+- use your business's own payment types, with their references
+- open the shift, make cash drops and paid-outs, take an X-read and cash up
+- refund and exchange this till's own sales, and take back empties
+- charge clearance prices
+- find and add customers, and earn and use loyalty rewards, among the customers this till knows
+- run the car wash: check cars in, the queue and bays, washers, payment and paying out washers
+- clock in and out
+- count stock
+- print receipts, bills and kitchen and bar tickets
+
+## What is different on the app
+
+- **No kitchen display.** Orders from the app don't show on the kitchen display. If your site has kitchen or bar printers, **Send** prints a ticket for each station. Items sent later print as ADDED, and a void prints a VOID ticket. Without those printers, the till hides **Send** and items are made when the order is paid. **Mark served** doesn't appear.
+- **No ready alerts.** Waiters don't get a message on the app when the kitchen finishes.
+- **Tables aren't shared while offline.** A till offline knows only its own open orders. It can't see a table opened on another till until both have synced.
+- **Each app till has its own drawer.** It opens its own shift and cashes up on its own, with its own Z-report numbers. Where each cashier has their own drawer, you have your own drawer on each app till.
+- **Clock-ins are per till while offline.** An offline till doesn't know you clocked in on another till.
+- **Refunds of other tills' sales need the internet.** The till refunds its own sales offline. For a sale another till took, it needs a connection.
+- **No bookings.** The app doesn't show bookings or check out appointments.
+- **Taking a line off.** In a line's first 2 minutes on the order, and while nothing is paid, **−** and **remove** are a free correction. After that, or once the order has a payment, taking a line off is a void that a manager approves. The line stays on the order as a void.
+
+## Printing
+
+The app prints on the till unit's own printer, such as a Sunmi's, or on a receipt printer on your business's network. It prints without internet.
+
+- After an order is paid in full, the receipt prints, if receipts are on for this till.
+- **Print bill** prints the bill for the table. It changes nothing on the order.
+- **Receipts** on the floor lists this till's latest paid orders, newest first. One that never printed shows **not printed** and prints as the original. One that did print prints as a COPY.
+- The cash drawer opens for every cash payment.
+- At cash-up, the Z-report prints, unless your site switched that off.
+
+If the printer is out of paper or its cover is open, the till says so. The sale is recorded anyway. Fix the printer, then print the receipt from **Receipts**.
+
+If a kitchen or bar printer can't print, the till holds its tickets and keeps trying. The header says how many tickets are waiting, for example "Kitchen: 2 tickets not printed yet". Fix the printer and they print by themselves.
+
+## Customers and cars the till knows
+
+Offline, the till can find a customer only if it looked them up online lately, or if they were added on this till. It keeps up to 2 000 customers. At a car wash it keeps the cars it has seen in the same way.
+
+## Item photos
+
+The till downloads the menu's photos after it syncs and keeps them, so the picture cards show photos offline too.
+
+## Till settings
+
+**Till settings** is a tile on the lock screen. It signs in owners and managers only, and closes by itself after 3 minutes untouched. A manager uses it to:
+
+- see the till's name, site and sync status, and tap **Sync now**
+- see what the cloud refused, and tap **Send them again** once the cause is fixed
+- choose the receipt printer, print a test page and set the paper width
+- check the kitchen and bar printers, and tap **Print them now** or **Drop** for tickets that haven't printed
+- switch this till between light, dark and automatic
+- see the app's version, with a download link when an update is available
+- unlink the till
+
+## When the till stops trading
+
+Sometimes the till shows a full screen instead of the lock screen. It says what happened and how many records are still waiting to upload. Tell your manager.
+
+| Screen | What to do |
+| --- | --- |
+| **Connect to the internet** | The till hasn't synced for 14 days. Connect it, and it trades again as soon as it syncs. It warns you from 7 days. |
+| **Check the date and time** | The tablet's clock is wrong. Turn on automatic date and time in the tablet's settings, then tap **Try again**. |
+| **This till can't trade** | The till was removed from your business. A manager sets it up again. |
+| **Account suspended** or **Account closed** | The owner signs in to the back office to see why. |
+| Run out of order numbers | The till sold all its order numbers offline. Connect it, and new numbers come with the next sync. |
+
+## Common problems
+
+| Problem | What to do |
+| --- | --- |
+| "No item with barcode" for an item that has one | The till may have the old menu. Ask a manager to tap **Sync now** in **Till settings**. |
+| A scan types into a field, or does nothing | Use **Type a barcode** and ask your manager to check the scanner's settings. |
+| Your new PIN isn't accepted | The till has the old staff list until it syncs. Wait a minute online, or ask a manager to tap **Sync now**. |
+| No **Count stock** | No count is open, or the till hasn't synced since one started. Ask a manager to tap **Sync now**. |
+| 18+ items refused | It is outside the hours your business may sell alcohol. If the time looks wrong, check the tablet's date and time. |
+| The till still opens on the floor after your site moved to counter sales | It has the old settings until it syncs. Ask a manager to tap **Sync now**. |
+
+A manager sets up each till. See [Tills, kitchen screens and printers →](/waitron/owners/devices-and-printers). If a problem stays, your manager can email [support@argox.africa](mailto:support@argox.africa).

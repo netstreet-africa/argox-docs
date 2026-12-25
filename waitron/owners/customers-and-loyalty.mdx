@@ -1,0 +1,165 @@
+---
+title: "Customers, loyalty, prepaid cards and memberships"
+sidebarTitle: "Customers and loyalty"
+description: "Keep customer records and their consent in Waitron, run stamp cards and points, and sell prepaid wash cards, rand balances and monthly memberships."
+icon: "star"
+keywords: ["Waitron", "customers", "POPIA", "consent", "loyalty", "stamp card", "points", "rewards", "prepaid", "memberships", "deferred revenue", "export", "delete customer"]
+---
+
+Waitron keeps one record for each customer, found by their mobile number, and shares it across every site and every side of your business. On that record you build loyalty: stamp cards, points, prepaid cards and memberships. This page shows you how to look after customer records and their consent, set up stamp cards and points, and sell prepaid cards and memberships.
+
+Customers are in every plan. Loyalty, prepaid cards and memberships need the "Loyalty, prepaid and memberships" feature in your plan, and the Customers module switched on.
+
+## Customers
+
+The **Customers** page lists your customers with their number, visits, whether they agreed to messages and offers, and when they were added. Search by number, name or loyalty card.
+
+A customer belongs to your whole business: every site, and the restaurant, car wash, salon or shop side of it. No other business sees them, even one with the same customer. Waitron takes South African mobile numbers only, typed any usual way, such as 082 123 4567 or +27 82 123 4567.
+
+### Add a customer
+
+Staff usually add customers at the till when they put one on a sale. To add one in the back office:
+
+<Steps>
+  <Step title="Fill in the details">
+    Under **Add a customer**, type the **Mobile number** and **Name**. The email address, birthday, loyalty card or key ring number, and notes are optional.
+  </Step>
+  <Step title="Record their consent">
+    Tick only what the customer agreed to: **Messages about their visits, bookings and rewards**, **Offers and news**, or both.
+  </Step>
+  <Step title="Save">
+    Choose **Add customer**.
+  </Step>
+</Steps>
+
+On the till, cashiers and waiters see a customer's name and the last digits of their number, such as 082 \*\*\* 4567. They never see the full number, the email address, the birthday or the notes.
+
+### A customer's page
+
+Open a customer to see their visits, what they spent (paid, less refunds) and when they were added. The page also shows their bookings, prepaid cards and memberships, loyalty stamps and points, details, every visit and their loyalty history.
+
+From here you can:
+
+- **Change details**, such as their name or loyalty card.
+- **Add or take off stamps or points**, for example for a stamp the till missed. Give the reason under **Why**.
+- **Make a link** to **The customer's card**: a page that shows their stamps and points for your business, with no login. It never shows their number. **New link** replaces it, and **Stop the link** turns it off.
+- **Change**, **Pause**, **Resume** or **Cancel** a membership, or adjust a prepaid card.
+
+### Consent
+
+Waitron keeps two kinds of consent apart: messages about their visits, bookings and rewards, and offers and news. Each change is kept with when it happened, how (at a till, in the back office, on the booking link or by an SMS reply) and who recorded it.
+
+Under **Consent** on a customer's page, choose **Withdraw** when a customer asks you to stop, or **Record agreement** when they agree. A customer who replies STOP to an SMS is opted out. See [Messages →](/waitron/owners/branding-and-messages#messages).
+
+### When a customer asks for their data
+
+Under POPIA, a customer can ask what you hold about them, or ask you to delete it. An owner or manager signed in with an email address and password can do both from the customer's page:
+
+- **Export (JSON)** or **Export (CSV)** downloads what Waitron holds about the customer, such as their details, visits, cards and points, memberships, vehicles, messages and consent history.
+- **Delete customer** removes their number, name, email address, birthday, notes, card link and consent history for good. Their sales and loyalty history stay, without their name, so your takings and reports don't change.
+
+<Warning>
+  Deleting a customer can't be undone.
+</Warning>
+
+## Stamp cards
+
+A stamp card gives a reward after a number of stamps, such as "every 10th wash free". A customer earns a stamp for each item the card covers, on every till and site, once the sale is paid with the customer on it. Several cards can run at once.
+
+<Steps>
+  <Step title="Name the card">
+    On **Loyalty**, under **Add a stamp card**, give it a **Name**, such as "Wash card" or "Coffee card". Set the **Stamps for a reward**.
+  </Step>
+  <Step title="Choose the reward">
+    Under **Reward**, choose **A free item**, **An amount off an item** or **A percentage off an item**. For a free item, you can set the most it may be worth under **Up to / amount off (R)**, or leave it blank for any price.
+  </Step>
+  <Step title="Set the rules">
+    Optionally, set the least a sale must come to, and the number of days after which stamps run out. Tick **At most one stamp a sale** to give one stamp a visit, however many items. At a car wash, tick **A card per vehicle** to count the car's washes, whoever brings it.
+  </Step>
+  <Step title="Choose what earns a stamp">
+    Tick the categories or items that earn a stamp. Tick nothing for every item.
+  </Step>
+  <Step title="Save">
+    Choose **Add stamp card**.
+  </Step>
+</Steps>
+
+When a card has enough stamps, the till offers the reward. It goes on one item of the sale, and a reward item earns no stamp. A refund takes back the stamps its items earned, and gives back a reward used on them.
+
+## Points
+
+Points are optional. Under **Points**, tick **Give points** and set:
+
+- **A point for every (R)**: how much a customer spends to earn a point. Deposits don't earn points.
+- **A point is worth (R)**: what a point is worth when it is used.
+- **Used from (points)**: the fewest points a customer can use.
+
+Points don't run out.
+
+## Loyalty reports
+
+The **Loyalty** page shows the stamps issued, rewards given, points earned and your loyalty liability: rewards earned but not used yet, and points outstanding in rand. It also lists your top customers by spend.
+
+**Rewards used twice** lists rewards that two tills used at the same time while they were offline. Waitron keeps both and flags them, and the card owes the stamps until later ones fill it.
+
+## Prepaid cards and memberships
+
+A prepaid product is something a customer pays for now and uses later. It can give:
+
+- **A number of washes**, such as "10 washes for R 700", of the services you choose.
+- **A rand balance**, such as "R 500 card".
+- **A monthly membership**: a number of washes a month of the services you choose, or unlimited.
+
+<Frame caption="Prepaid products, with what is still owed to customers">
+  <img src="/images/products/waitron/back-office-prepaid.webp" alt="The Prepaid and memberships page in the Waitron back office, with what is still owed, used and sold above a list of prepaid products" />
+</Frame>
+
+### Add a prepaid product
+
+<Steps>
+  <Step title="Add the item to your menu">
+    A prepaid product is sold at the till as an item on your menu, and the item's price is what it costs. Add that item first. See [Menu, services or products →](/waitron/owners/menu).
+  </Step>
+  <Step title="Create the product">
+    On **Prepaid and memberships**, under **Add a prepaid product**, give it a **Name** and choose the item under **Sold at the till as**.
+  </Step>
+  <Step title="Choose what it gives">
+    Under **What it gives**, choose washes, a rand balance or a membership, and fill in the number of washes or the balance. For a membership, set how often it renews, in months. Leave the washes blank for unlimited.
+  </Step>
+  <Step title="Set when it runs out">
+    Under **Runs out after (days)**, type a number, or leave it blank for never.
+  </Step>
+  <Step title="Choose the VAT and services">
+    Choose when VAT applies, and tick the services it pays for. Tick none for any service.
+  </Step>
+  <Step title="Save">
+    Choose **Add product**.
+  </Step>
+</Steps>
+
+### VAT on prepaid products
+
+For each product, choose when VAT applies:
+
+- **When sold (a voucher for a specific service)**: the sale of the card is taxed, and the washes it pays for carry no VAT again. This is the usual choice for washes cards and memberships.
+- **When used (a monetary voucher)**: the sale of the card is outside VAT, and each use is taxed as an ordinary sale. This is the usual choice for rand balances.
+
+### Selling and using them
+
+Staff put the customer on the sale, ring up the prepaid item and take payment. The till refuses to sell one without a customer. Sold on a car wash job, the card belongs to that car.
+
+To use one, staff choose **Prepaid** when the customer pays. A washes card or membership pays for the services it covers. A rand balance pays up to what is left. Expired cards, and lapsed, paused or cancelled memberships, don't pay.
+
+### Memberships
+
+A membership lapses once it is past its renewal date, and stops paying. Waitron can remind the customer by message three days before it renews. See [Messages →](/waitron/owners/branding-and-messages#messages). Renewals are sold at the till: selling the membership again renews it for another month. Waitron doesn't collect renewals by debit order.
+
+### What is still owed
+
+Prepaid money is owed to the customer until they use it. The page shows:
+
+- **Still owed on prepaid (deferred revenue)**: rand balances at face value, and washes at their share of what was paid.
+- **Prepaid used**, and what was **Sold and renewed**, over the period you choose.
+- **Memberships active / lapsed**.
+
+**To check** lists anything that needs a look: uses an offline till made past what was left, cards sold without a customer, and cards refunded after they were used.

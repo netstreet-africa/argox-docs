@@ -76,6 +76,68 @@
         ]
       },
       {
+        "tab": "Waitron guides",
+        "groups": [
+          {
+            "group": "Waitron guides",
+            "icon": "book-open",
+            "pages": [
+              "waitron/index"
+            ]
+          },
+          {
+            "group": "Owners and managers",
+            "icon": "store",
+            "pages": [
+              "waitron/owners/overview",
+              "waitron/owners/menu",
+              "waitron/owners/staff",
+              "waitron/owners/sites-and-tills",
+              "waitron/owners/devices-and-printers",
+              "waitron/owners/payments-and-cash",
+              "waitron/owners/reports-and-invoices",
+              "waitron/owners/customers-and-loyalty",
+              "waitron/owners/accounts",
+              "waitron/owners/bookings",
+              "waitron/owners/car-wash",
+              "waitron/owners/stock",
+              "waitron/owners/branding-and-messages",
+              "waitron/owners/modules-and-account"
+            ]
+          },
+          {
+            "group": "Staff",
+            "icon": "cash-register",
+            "pages": [
+              "waitron/staff/overview",
+              "waitron/staff/taking-orders",
+              "waitron/staff/taking-payment",
+              "waitron/staff/shifts-and-cash",
+              "waitron/staff/refunds-and-empties",
+              "waitron/staff/kitchen-display",
+              "waitron/staff/counting-stock",
+              "waitron/staff/car-wash",
+              "waitron/staff/bookings",
+              "waitron/staff/android-till"
+            ]
+          },
+          {
+            "group": "Guests",
+            "icon": "user",
+            "pages": [
+              "waitron/guests/overview",
+              "waitron/guests/ordering-at-your-table",
+              "waitron/guests/booking-online",
+              "waitron/guests/managing-your-booking",
+              "waitron/guests/loyalty-and-prepaid",
+              "waitron/guests/at-a-car-wash",
+              "waitron/guests/receipts-and-tax-invoices",
+              "waitron/guests/messages-and-privacy"
+            ]
+          }
+        ]
+      },
+      {
         "tab": "Release notes",
         "groups": [
           {

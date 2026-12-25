@@ -1,0 +1,127 @@
+---
+title: "Read your reports and issue tax invoices"
+sidebarTitle: "Reports and tax invoices"
+description: "Run sales, VAT, staff and cash-up reports in Waitron, get weekly and monthly reports by email, add your VAT details and issue full tax invoices."
+icon: "chart-column"
+keywords: ["Waitron", "reports", "sales", "VAT", "email reports", "weekly report", "monthly report", "tax invoice", "SARS", "credit notes", "refunds", "daily briefing"]
+---
+
+Waitron keeps a record of every sale, payment, refund and cash-up, and the back office turns them into reports. This page shows you how to run a report for any dates and sites, how to get a weekly and monthly report by email, and how to set up your VAT details so the tills issue tax invoices. It also covers full tax invoices for buyers and the list of credit notes.
+
+## Run a report
+
+Go to **Reports**. Choose the **From** and **To** dates and a site, or **All sites**, and choose **Run**. Pop-ups are in the site list too.
+
+<Frame caption="A week of sales at a car wash">
+  <img src="/images/products/waitron/back-office-reports.webp" alt="The Reports page in the Waitron back office, with date and site filters above gross sales, jobs, voids, sales by day and sales by hour" />
+</Frame>
+
+Reports go by business day, not the calendar day. Each site's day ends at the time set on its till settings, so a late night's sales after midnight count to the day before. See [When the business day ends →](/waitron/owners/sites-and-tills#when-the-business-day-ends).
+
+### What a report shows
+
+| Card | What it shows |
+| --- | --- |
+| **Gross sales** | Sales including VAT, with the net amount and the VAT |
+| **Orders** | The number of orders and the average spend. A car wash calls them **Jobs**, a salon **Appointments**. |
+| **Food cost** | The cost of what was sold, from the recipes, as a share of sales |
+| **Avg ticket time** and **Voids** | How long the kitchen took, and what was voided |
+| **Sales by day** and **Sales by hour** | When you sold |
+| **Takings by payment type** | Payments and takings for cash, card and each of your payment types |
+| **VAT** | Sales and VAT for standard-rated, zero-rated and exempt items |
+| **Refunds** | Refunds by reason and by who approved them |
+| **Deposits** | Deposits charged on bottles and crates, paid back for empties, and held for customers |
+| **Top items** | What sold most, by quantity and sales |
+| **Staff** | Each person's orders, sales, average and what they rang up |
+| **Cash-ups** | Every cash-up in the period, with its variance |
+
+Some cards only show when the module behind them is on, such as **Food cost** with Stock and **Deposits** with Deposits and empties. For cash-ups and Z-reports, see [Payments and cash-ups →](/waitron/owners/payments-and-cash#cash-ups-and-z-reports).
+
+## Email reports
+
+Waitron can email a summary of your trading:
+
+- **Weekly report**: every Monday at 07:00, for the week before.
+- **Monthly report**: on the 1st at 07:00, for the month before.
+
+Each one covers sales against the period before, sales by day, payments, top items, staff, sites and pop-ups, cash-ups and variances, costs and losses such as food cost, wastage and voids, and low stock. It ends with a link to open Waitron.
+
+Only the owner chooses who gets them. Managers can see the settings.
+
+<Steps>
+  <Step title="Open the settings">
+    On **Reports**, go to **Email reports**.
+  </Step>
+  <Step title="Choose the reports">
+    Tick **Send this report** for the weekly report, the monthly report or both.
+  </Step>
+  <Step title="Add the recipients">
+    Type up to 20 email addresses under **Recipients**, separated by commas.
+  </Step>
+  <Step title="Save">
+    Choose **Save**.
+  </Step>
+</Steps>
+
+To see what a report looks like, choose **Send me last week's report now** or **Send me last month's report now**. It goes to the recipients. The card shows when each report was last sent, and any error.
+
+{/* TODO (ArgoX): Email reports need email to be set up on our side. Confirm it is on for every business, or say when it isn't. */}
+
+## Ask your business
+
+**Ask your business** (or **Ask your restaurant**) gives you a **Daily briefing**: a few short notes from your own trading data.
+
+If your plan includes the AI assistant, you can also ask questions in plain English about your sales, staff and stock, such as "Which waiter sold the most this month?" or "What should I reorder today?". The answers come from your own data.
+
+{/* TODO (ArgoX): Asking questions also needs the assistant to be set up on our side. Confirm whether it is on for every business with the AI assistant in its plan. */}
+
+## Your tax details
+
+The tills need your VAT details to issue tax invoices. Only the owner can change them.
+
+<Steps>
+  <Step title="Open your tax details">
+    Go to **Tax invoices** (or **Tax details**, when the Tax invoices module is off) and find **Your tax details**.
+  </Step>
+  <Step title="Fill them in">
+    Type your **Registered name** as it is on your SARS registration, your **VAT number** (10 digits, starting with 4) and your **Address**. A site's own address is used on its invoices when it has one.
+  </Step>
+  <Step title="Check the VAT rate">
+    Check the **VAT rate**. A change applies to sales from then on: paid sales keep the rate they were paid at.
+  </Step>
+  <Step title="Save">
+    Save your changes. The badge changes to **VAT registered**.
+  </Step>
+</Steps>
+
+Once you add your VAT number, every paid order is a tax invoice, and receipts show "Tax invoice", your VAT number and the VAT included. Without a VAT number, Waitron issues receipts with no VAT on them, and there are no tax invoices.
+
+### Invoice numbers
+
+Each site has a fixed prefix, set from its name when the site is created, which never changes. An invoice number is the prefix and the order number, such as SAN-1042. **Invoice numbers by site** lists each site's prefix.
+
+## Issue a full tax invoice
+
+The receipt the till prints is an abridged tax invoice. SARS needs a full tax invoice, with the buyer's details, for a sale over R 5 000, and a business buying a meal may ask for one at any amount.
+
+<Steps>
+  <Step title="Find the sale">
+    On **Tax invoices**, search by invoice number, such as "SAN-1042" or "1042". The list shows the latest 50. Sales over R 5 000 without a buyer show **Needs buyer**.
+  </Step>
+  <Step title="Add the buyer">
+    Open the invoice and type the buyer's name, address and, if they are VAT registered, their VAT number.
+  </Step>
+  <Step title="Send or print it">
+    Under **Email it**, type the buyer's email address and choose **Send**. Or print it, or save it as a PDF from the print window.
+  </Step>
+</Steps>
+
+Without the buyer's details, an invoice printed from the back office says COPY, because the till's slip was the original. The invoice page also shows any card slip photos and the credit notes against the sale.
+
+## Credit notes and refunds
+
+Every refund and exchange has a credit note. To list them, go to **Tax invoices** and open **Credit notes and refunds**. Choose the dates, a site and a reason, and choose **Run**.
+
+The list shows each credit note with its date, the original sale, the site and till, who refunded it, who approved it, the reason, the amount and how the money went back. **Download CSV** gives you all of them in a spreadsheet file.
+
+The owner can also let tills refund sales made at other sites here. See [Refunds at other sites →](/waitron/owners/payments-and-cash#refunds-at-other-sites).
